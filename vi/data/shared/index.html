@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Dịch vụ dùng chung và phân tích | Synapse Edu</title>
+<meta name="description" content="Những gì mọi phần cùng dùng: cách dịch vụ đăng nhập và được tách biệt, thông báo, tệp tải lên, nhật ký kiểm tra, luồng sự kiện giữa các phần, và phân tích học tập nằm trong hồ sơ nhà trường.">
+<meta name="robots" content="noindex, nofollow"><link rel="canonical" href="https://manolaz.github.io/synapse-edu-site/vi/data/shared/">
+<link rel="alternate" hreflang="en" href="https://manolaz.github.io/synapse-edu-site/data/shared/">
+<link rel="alternate" hreflang="vi" href="https://manolaz.github.io/synapse-edu-site/vi/data/shared/">
+<script>
+  // Apply a remembered theme before first paint. Storage may be unavailable: then follow the system.
+  try { var t = localStorage.getItem("theme"); if (t === "light" || t === "dark") document.documentElement.setAttribute("data-theme", t); } catch (e) {}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="https://manolaz.github.io/synapse-edu-site/css/site.css?h=430a08c8f8319c3ee116">
+<link rel="stylesheet" href="https://manolaz.github.io/synapse-edu-site/css/map.css?h=99e954e39e436b785b22">
+<link rel="icon" href="https://manolaz.github.io/synapse-edu-site/svg/icons/platform.svg" type="image/svg+xml">
+</head>
+<body>
+<a class="skip" href="#main">Chuyển đến nội dung</a>
+<header class="site-head">
+<div class="wide">
+<a class="brand" href="https://manolaz.github.io/synapse-edu-site/vi/"><span class="brand-mark"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="2.6"/><circle cx="4.5" cy="12" r="2"/><circle cx="19" cy="5.5" r="2"/><circle cx="19" cy="18.5" r="2"/><path d="M6.5 12h2.9M14.1 10.4l3.4-3.4M14.1 13.6l3.4 3.4"/></svg>
+</span>Synapse Edu</a>
+<nav aria-label="Nền tảng">
+<ul class="nav">
+<li><a href="https://manolaz.github.io/synapse-edu-site/vi/platform/">Nền tảng</a></li>
+<li><a href="https://manolaz.github.io/synapse-edu-site/vi/solutions/">Dành cho ai</a></li>
+<li><a href="https://manolaz.github.io/synapse-edu-site/vi/flows/">Cách hoạt động</a></li>
+<li><a href="https://manolaz.github.io/synapse-edu-site/vi/data/" aria-current="page">Dữ liệu và quy tắc</a></li>
+<li><a href="https://manolaz.github.io/synapse-edu-site/vi/trust/">An toàn và tin cậy</a></li>
+<li><a href="https://manolaz.github.io/synapse-edu-site/vi/roadmap/">Lộ trình</a></li>
+</ul>
+</nav>
+<div class="tools">
+<a class="lang" href="https://manolaz.github.io/synapse-edu-site/data/shared/" hreflang="en" lang="en">English</a>
+<button type="button" class="theme" data-theme-toggle hidden aria-label="Chuyển giao diện sáng hoặc tối" title="Chuyển giao diện sáng hoặc tối"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 3.5v17a8.5 8.5 0 0 0 0-17z" fill="currentColor"/></svg></button>
+</div>
+</div>
+</header>
+<p class="preview-note"><span class="wide">Bản xem trước: trang đang được rà soát. Trạng thái tính năng và chi tiết có thể thay đổi.</span></p>
+<main id="main">
+
+<header class="page-head p-platform">
+<div class="wide">
+<p class="kicker"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="2.6"/><circle cx="4.5" cy="12" r="2"/><circle cx="19" cy="5.5" r="2"/><circle cx="19" cy="18.5" r="2"/><path d="M6.5 12h2.9M14.1 10.4l3.4-3.4M14.1 13.6l3.4 3.4"/></svg>
+<a href="https://manolaz.github.io/synapse-edu-site/vi/data/">Dữ liệu và quy tắc</a></p>
+<h1>Dịch vụ dùng chung và phân tích</h1>
+<p class="lede">Những gì mọi phần cùng dùng: cách dịch vụ đăng nhập và được tách biệt, thông báo, tệp tải lên, nhật ký kiểm tra, luồng sự kiện giữa các phần, và phân tích học tập nằm trong hồ sơ nhà trường.</p>
+</div>
+</header>
+<section class="band">
+<div class="wide">
+<div class="two-col">
+<div>
+<h2>Những gì được lưu</h2>
+<ul class="kept">
+<li>Tài khoản dịch vụ: mỗi dịch vụ đăng nhập và chỉ được chạm vào phần của mình</li>
+<li>Thông báo có tiêu đề ngắn và đường dẫn, không bao giờ có tên trẻ</li>
+<li>Tệp tải lên như ảnh sản phẩm và học bạ PDF</li>
+<li>Nhật ký kiểm tra chỉ ghi thêm</li>
+<li>Luồng sự kiện: các thông báo ngắn (chủ đề, số bản ghi, tổ chức) giữa các phần</li>
+<li>Phân tích học tập: số liệu chuyên cần, tiến bộ và nhận xét, nằm trong hồ sơ nhà trường</li>
+</ul>
+</div>
+<aside class="never p-platform">
+<h2>Không bao giờ đi đến</h2>
+<p>Sự kiện chỉ mang số bản ghi, không bao giờ mang nội dung. Phân tích học tập không bao giờ rời hồ sơ nhà trường.</p>
+</aside>
+</div>
+</div>
+</section>
+<section class="band">
+<div class="wide">
+<h2>Ai ghi và ai đọc</h2>
+<div class="table-scroll" tabindex="0">
+<table class="records">
+<thead><tr><th scope="col">Hồ sơ</th><th scope="col">Ai ghi</th><th scope="col">Ai đọc</th></tr></thead>
+<tbody>
+<tr><td>Thông báo</td><td><span class="who"><span class="who-chip who-system">Synapse</span></span></td><td><span class="who"><span class="who-chip who-system">Mọi người</span></span></td></tr>
+<tr><td>Nhật ký kiểm tra</td><td><span class="who"><span class="who-chip who-system">Synapse</span></span></td><td><span class="who"><span class="who-chip who-system">Synapse</span></span></td></tr>
+<tr><td>Phân tích học tập</td><td><span class="who"><span class="who-chip who-system">Synapse</span></span></td><td><span class="who"><a class="who-chip" href="https://manolaz.github.io/synapse-edu-site/vi/solutions/org-admin/">Chủ trường và quản trị viên</a><a class="who-chip" href="https://manolaz.github.io/synapse-edu-site/vi/solutions/teacher/">Giáo viên</a></span></td></tr>
+</tbody>
+</table>
+</div>
+</div>
+</section>
+<section class="band">
+<div class="wide">
+<h2>Quy tắc áp dụng</h2>
+<ul class="rule-links">
+<li><a href="https://manolaz.github.io/synapse-edu-site/vi/data/requirements/#r1"><span class="rule-id">R1</span>Dữ liệu của mỗi tổ chức được tách riêng</a></li>
+<li><a href="https://manolaz.github.io/synapse-edu-site/vi/data/requirements/#r8"><span class="rule-id">R8</span>Không để bí mật trong mã nguồn</a></li>
+</ul>
+</div>
+</section>
+<section class="band">
+<div class="wide">
+<details class="tech">
+<summary>Dành cho bộ phận CNTT và bảo vệ dữ liệu của bạn</summary>
+<dl>
+<dt>Mô-đun lược đồ</dt>
+<dd><code>db/schema/00_core/</code>, <code>db/schema/20_shared/</code>, <code>db/schema/95_analytics/</code></dd>
+<dt>Domain trong phân quyền cơ sở dữ liệu</dt>
+<dd>core (hệ thống), shared (mọi dịch vụ), và edu cho phân tích học tập</dd>
+<dt>Chủ sở hữu</dt>
+<dd>Migration cho core; mọi dịch vụ cho shared; cơ sở dữ liệu duy trì các view phân tích</dd>
+<dt>Mã bản ghi</dt>
+<dd>Sự kiện có mã [thời gian, ulid], đọc từ cũ nhất và xoá khi đã chuyển đi; view phân tích bắt đầu bằng bản ghi của trường</dd>
+<dt>Quyết định kiến trúc</dt>
+<dd>ADR 0009, ADR 0019, ADR 0020, ADR 0023</dd>
+<dt>Bảng (14)</dt>
+<dd><ul class="table-names"><li><code>service_account</code></li><li><code>notification</code></li><li><code>upload</code></li><li><code>audit_log</code></li><li><code>outbox</code></li><li><code>processed_message</code></li><li><code>session_stats</code></li><li><code>skill_observation_daily</code></li><li><code>review_turnaround</code></li><li><code>submission_queue</code></li><li><code>assessment_stats</code></li><li><code>enrollment_stats</code></li><li><code>learner_skill</code></li><li><code>attendance_summary</code></li></ul></dd>
+<dt>Vấn đề còn mở</dt>
+<dd><ul><li>Thông báo và tệp tải lên hiện chưa thể xoá; thời hạn lưu trữ vẫn đang chờ quyết định.</li></ul></dd>
+</dl>
+</details>
+</div>
+</section>
+
+</main>
+<footer class="site-foot">
+<div class="wide">
+<div>
+<p>Synapse Edu đang được phát triển. Trạng thái tính năng được cập nhật trên trang lộ trình.</p>
+<p>Liên hệ: <a href="mailto:tristan@amoca.xyz">tristan@amoca.xyz</a></p>
+</div>
+<ul class="foot-links">
+<li><a href="https://manolaz.github.io/synapse-edu-site/vi/roadmap/">Lộ trình</a></li>
+<li><a href="https://manolaz.github.io/synapse-edu-site/vi/components/">Thành phần bản đồ</a></li>
+</ul>
+</div>
+</footer>
+<script src="https://manolaz.github.io/synapse-edu-site/js/site.js?h=64cf452db1c365668bb7" defer></script>
+</body>
+</html>

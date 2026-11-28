@@ -1,0 +1,375 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Thành phần bản đồ | Synapse Edu</title>
+<meta name="description" content="Mọi bản đồ trên trang này được vẽ từ cùng những mảnh nhỏ. Thêm một luồng, một biểu tượng hay cả một phần sản phẩm mới bằng cách thêm dữ liệu, không phải vẽ lại hình.">
+<meta name="robots" content="noindex, nofollow"><link rel="canonical" href="https://manolaz.github.io/synapse-edu-site/vi/components/">
+<link rel="alternate" hreflang="en" href="https://manolaz.github.io/synapse-edu-site/components/">
+<link rel="alternate" hreflang="vi" href="https://manolaz.github.io/synapse-edu-site/vi/components/">
+<script>
+  // Apply a remembered theme before first paint. Storage may be unavailable: then follow the system.
+  try { var t = localStorage.getItem("theme"); if (t === "light" || t === "dark") document.documentElement.setAttribute("data-theme", t); } catch (e) {}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="https://manolaz.github.io/synapse-edu-site/css/site.css?h=430a08c8f8319c3ee116">
+<link rel="stylesheet" href="https://manolaz.github.io/synapse-edu-site/css/map.css?h=99e954e39e436b785b22">
+<link rel="icon" href="https://manolaz.github.io/synapse-edu-site/svg/icons/platform.svg" type="image/svg+xml">
+</head>
+<body>
+<a class="skip" href="#main">Chuyển đến nội dung</a>
+<header class="site-head">
+<div class="wide">
+<a class="brand" href="https://manolaz.github.io/synapse-edu-site/vi/"><span class="brand-mark"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="2.6"/><circle cx="4.5" cy="12" r="2"/><circle cx="19" cy="5.5" r="2"/><circle cx="19" cy="18.5" r="2"/><path d="M6.5 12h2.9M14.1 10.4l3.4-3.4M14.1 13.6l3.4 3.4"/></svg>
+</span>Synapse Edu</a>
+<nav aria-label="Nền tảng">
+<ul class="nav">
+<li><a href="https://manolaz.github.io/synapse-edu-site/vi/platform/">Nền tảng</a></li>
+<li><a href="https://manolaz.github.io/synapse-edu-site/vi/solutions/">Dành cho ai</a></li>
+<li><a href="https://manolaz.github.io/synapse-edu-site/vi/flows/">Cách hoạt động</a></li>
+<li><a href="https://manolaz.github.io/synapse-edu-site/vi/data/">Dữ liệu và quy tắc</a></li>
+<li><a href="https://manolaz.github.io/synapse-edu-site/vi/trust/">An toàn và tin cậy</a></li>
+<li><a href="https://manolaz.github.io/synapse-edu-site/vi/roadmap/">Lộ trình</a></li>
+</ul>
+</nav>
+<div class="tools">
+<a class="lang" href="https://manolaz.github.io/synapse-edu-site/components/" hreflang="en" lang="en">English</a>
+<button type="button" class="theme" data-theme-toggle hidden aria-label="Chuyển giao diện sáng hoặc tối" title="Chuyển giao diện sáng hoặc tối"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 3.5v17a8.5 8.5 0 0 0 0-17z" fill="currentColor"/></svg></button>
+</div>
+</div>
+</header>
+<p class="preview-note"><span class="wide">Bản xem trước: trang đang được rà soát. Trạng thái tính năng và chi tiết có thể thay đổi.</span></p>
+<main id="main">
+
+<header class="page-head">
+<div class="wide">
+<h1>Thành phần bản đồ</h1>
+<p class="lede">Mọi bản đồ trên trang này được vẽ từ cùng những mảnh nhỏ. Thêm một luồng, một biểu tượng hay cả một phần sản phẩm mới bằng cách thêm dữ liệu, không phải vẽ lại hình.</p>
+</div>
+</header>
+<section class="band">
+<div class="wide">
+<h2>Bộ thành phần bản đồ</h2>
+<figure class="map" id="map-kit">
+<div class="map-scroll" tabindex="0" role="region" aria-label="Mọi thành phần bản đồ">
+<svg class="flowmap" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 250" width="1100" height="250" role="img" aria-labelledby="map-kit-t map-kit-d" data-map="kit">
+<title id="map-kit-t">Mọi thành phần bản đồ</title>
+<desc id="map-kit-d">Mỗi loại nút một mẫu, nối bằng từng loại đường, nằm trong một ranh giới dữ liệu.</desc>
+<defs><pattern id="grid-kit" width="24" height="24" patternUnits="userSpaceOnUse"><path class="map-grid" d="M24 0H0V24"/></pattern></defs>
+<rect class="map-paper" width="1100" height="250"/>
+<rect width="1100" height="250" fill="url(#grid-kit)"/>
+<g class="zone z-boundary p-platform">
+<rect class="zone-bg" x="8" y="8" width="1084" height="234" rx="18"/>
+<svg class="map-icon" x="22" y="17" width="15" height="15" viewBox="0 0 24 24"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="10.5" width="14" height="10.5" rx="2"/><path d="M8 10.5V7a4 4 0 0 1 8 0v3.5"/><path d="M12 14.5v2.5"/></svg>
+</svg>
+<text class="zone-note" x="43" y="29">Ranh giới: dữ liệu của trẻ em ở lại bên trong</text>
+</g>
+<g class="edge e-flow p-school">
+<path class="edge-line" d="M184 140.0 L194.0 140.0 L194.0 140.0 L197 140.0"/>
+<polygon class="edge-arrow" points="204 140.0 194 134.0 194 146.0"/>
+</g>
+<g class="edge e-consent p-learning">
+<path class="edge-line" d="M364 140.0 L374.0 140.0 L374.0 140.0 L377 140.0"/>
+<polygon class="edge-arrow" points="384 140.0 374 134.0 374 146.0"/>
+</g>
+<g class="edge e-money p-commerce">
+<path class="edge-rail" d="M544 140.0 L554.0 140.0 L554.0 140.0 L557 140.0"/><path class="edge-inner" d="M544 140.0 L554.0 140.0 L554.0 140.0 L557 140.0"/>
+<polygon class="edge-arrow" points="564 140.0 554 134.0 554 146.0"/>
+</g>
+<g class="edge e-event p-commerce">
+<path class="edge-line" d="M724 140.0 L734.0 140.0 L734.0 140.0 L737 140.0"/>
+<polygon class="edge-arrow" points="744 140.0 734 134.0 734 146.0"/>
+</g>
+<g class="edge e-event p-outside">
+<path class="edge-line" d="M904 140.0 L914.0 140.0 L914.0 140.0 L917 140.0"/>
+<polygon class="edge-arrow" points="924 140.0 914 134.0 914 146.0"/>
+</g>
+<g class="edge e-flow p-school">
+<g class="edge-tag"><rect x="173.6" y="70" width="40.8" height="20" rx="10"/><text x="194" y="84">bước</text></g>
+</g>
+<g class="edge e-consent p-learning">
+</g>
+<g class="edge e-money p-commerce">
+</g>
+<g class="edge e-event p-commerce">
+</g>
+<g class="edge e-event p-outside">
+</g>
+
+<g class="node n-actor p-school" transform="translate(24 110)">
+<title>Người hoặc tổ chức</title>
+<rect class="node-box" width="160" height="60" rx="30.0"/>
+<circle class="node-dot" cx="30.0" cy="30.0" r="15"/>
+<svg class="map-icon" x="21.0" y="21.0" width="18" height="18" viewBox="0 0 24 24"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8.5" cy="6.5" r="3"/><path d="M2.5 20.5v-1a6 6 0 0 1 9.5-4.9"/><circle cx="17" cy="11.5" r="2.3"/><path d="M13.3 20.5a3.7 3.7 0 0 1 7.4 0"/></svg>
+</svg>
+<text class="node-label"><tspan x="52.0" y="26.5">Người</tspan><tspan x="52.0" y="41.5">hoặc tổ chức</tspan></text>
+<g class="node-step"><circle cx="156" cy="4" r="10"/><text x="156" y="8">1</text></g>
+</g>
+
+<g class="node n-step p-learning" transform="translate(204 110)">
+<title>Bước: có chấm trạng thái (Dự kiến)</title>
+<rect class="node-box" width="160" height="60" rx="10"/>
+<circle class="node-dot" cx="30.0" cy="30.0" r="15"/>
+<svg class="map-icon" x="21.0" y="21.0" width="18" height="18" viewBox="0 0 24 24"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 5h6a3.5 3.5 0 0 1 3.5 3.5V20a2.8 2.8 0 0 0-2.8-2.8H2.5z"/><path d="M21.5 5h-6A3.5 3.5 0 0 0 12 8.5V20a2.8 2.8 0 0 1 2.8-2.8h6.7z"/></svg>
+</svg>
+<text class="node-label"><tspan x="52.0" y="27.5">Bước</tspan></text>
+<text class="node-sub"><tspan x="52.0" y="42.0">có chấm trạng thái</tspan></text>
+<g class="node-step"><circle cx="156" cy="4" r="10"/><text x="156" y="8">2</text></g>
+<circle class="node-status s-planned" cx="148" cy="49" r="4"/>
+</g>
+
+<g class="node n-gate p-learning" transform="translate(384 110)">
+<title>Cổng kiểm tra: một quy tắc</title>
+<rect class="node-box" width="160" height="60" rx="10"/>
+<circle class="node-dot" cx="30.0" cy="30.0" r="15"/>
+<svg class="map-icon" x="21.0" y="21.0" width="18" height="18" viewBox="0 0 24 24"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 20 6v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6z"/><path d="m9 12 2.2 2.2L15.2 10"/></svg>
+</svg>
+<text class="node-label"><tspan x="52.0" y="27.5">Cổng kiểm tra</tspan></text>
+<text class="node-sub"><tspan x="52.0" y="42.0">một quy tắc</tspan></text>
+<g class="node-step"><circle cx="156" cy="4" r="10"/><text x="156" y="8">3</text></g>
+</g>
+
+<g class="node n-money p-commerce" transform="translate(564 110)">
+<title>Tiền: một khoản thanh toán</title>
+<rect class="node-box" width="160" height="60" rx="10"/>
+<circle class="node-dot" cx="30.0" cy="30.0" r="15"/>
+<svg class="map-icon" x="21.0" y="21.0" width="18" height="18" viewBox="0 0 24 24"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="6" rx="7" ry="2.8"/><path d="M5 6v6c0 1.6 3.1 2.8 7 2.8s7-1.2 7-2.8V6"/><path d="M5 12v6c0 1.6 3.1 2.8 7 2.8s7-1.2 7-2.8v-6"/></svg>
+</svg>
+<text class="node-label"><tspan x="52.0" y="27.5">Tiền</tspan></text>
+<text class="node-sub"><tspan x="52.0" y="42.0">một khoản thanh toán</tspan></text>
+<g class="node-step"><circle cx="156" cy="4" r="10"/><text x="156" y="8">4</text></g>
+</g>
+
+<g class="node n-event p-market" transform="translate(744 110)">
+<title>Sự kiện: báo phần khác</title>
+<rect class="node-box" width="160" height="60" rx="30.0"/>
+<circle class="node-dot" cx="30.0" cy="30.0" r="15"/>
+<svg class="map-icon" x="21.0" y="21.0" width="18" height="18" viewBox="0 0 24 24"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2.5 4.5 14H11l-1 7.5L18.5 10H12z"/></svg>
+</svg>
+<text class="node-label"><tspan x="52.0" y="27.5">Sự kiện</tspan></text>
+<text class="node-sub"><tspan x="52.0" y="42.0">báo phần khác</tspan></text>
+<g class="node-step"><circle cx="156" cy="4" r="10"/><text x="156" y="8">5</text></g>
+</g>
+
+<g class="node n-external p-outside" transform="translate(924 110)">
+<title>Bên ngoài: một dịch vụ</title>
+<rect class="node-box" width="160" height="60" rx="10"/>
+<circle class="node-dot" cx="30.0" cy="30.0" r="15"/>
+<svg class="map-icon" x="21.0" y="21.0" width="18" height="18" viewBox="0 0 24 24"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 18.5a4.2 4.2 0 0 1-.7-8.3 5.8 5.8 0 0 1 11.1-1.4 4.8 4.8 0 0 1 .3 9.7z"/><path d="M12 11v5M9.8 13.8 12 16l2.2-2.2"/></svg>
+</svg>
+<text class="node-label"><tspan x="52.0" y="27.5">Bên ngoài</tspan></text>
+<text class="node-sub"><tspan x="52.0" y="42.0">một dịch vụ</tspan></text>
+<g class="node-step"><circle cx="156" cy="4" r="10"/><text x="156" y="8">6</text></g>
+</g>
+</svg>
+</div>
+<figcaption><span>Mọi thành phần bản đồ</span><button type="button" class="map-download" data-map="kit" data-css="https://manolaz.github.io/synapse-edu-site/css/map.css" hidden>Tải SVG</button></figcaption>
+</figure>
+</div>
+</section>
+<section class="band">
+<div class="wide">
+<div class="legend">
+<h2 class="legend-title">Cách đọc bản đồ</h2>
+<ul class="legend-list">
+<li><svg class="flowmap legend-swatch" viewBox="0 0 64 36" width="64" height="36" aria-hidden="true">
+<g class="node n-actor p-school"><rect class="node-box" x="2" y="4" width="60" height="28" rx="14"/><circle class="node-dot" cx="18" cy="18" r="9"/></g>
+</svg><span>Một người hoặc tổ chức</span></li>
+<li><svg class="flowmap legend-swatch" viewBox="0 0 64 36" width="64" height="36" aria-hidden="true">
+<g class="node n-step p-school"><rect class="node-box" x="2" y="4" width="60" height="28" rx="7"/><circle class="node-dot" cx="18" cy="18" r="9"/></g>
+</svg><span>Một bước trên nền tảng</span></li>
+<li><svg class="flowmap legend-swatch" viewBox="0 0 64 36" width="64" height="36" aria-hidden="true">
+<g class="node n-gate p-school"><rect class="node-box" x="2" y="4" width="60" height="28" rx="7"/><circle class="node-dot" cx="18" cy="18" r="9"/></g>
+</svg><span>Một quy tắc phải được đáp ứng</span></li>
+<li><svg class="flowmap legend-swatch" viewBox="0 0 64 36" width="64" height="36" aria-hidden="true">
+<g class="node n-money p-school"><rect class="node-box" x="2" y="4" width="60" height="28" rx="7"/><circle class="node-dot" cx="18" cy="18" r="9"/></g>
+</svg><span>Dòng tiền</span></li>
+<li><svg class="flowmap legend-swatch" viewBox="0 0 64 36" width="64" height="36" aria-hidden="true">
+<g class="node n-event p-school"><rect class="node-box" x="2" y="4" width="60" height="28" rx="14"/><circle class="node-dot" cx="18" cy="18" r="9"/></g>
+</svg><span>Nền tảng báo cho phần khác</span></li>
+<li><svg class="flowmap legend-swatch" viewBox="0 0 64 36" width="64" height="36" aria-hidden="true">
+<g class="node n-external p-school"><rect class="node-box" x="2" y="4" width="60" height="28" rx="7"/><circle class="node-dot" cx="18" cy="18" r="9"/></g>
+</svg><span>Dịch vụ bên ngoài</span></li>
+<li><svg class="flowmap legend-swatch" viewBox="0 0 64 36" width="64" height="36" aria-hidden="true">
+<g class="edge e-flow p-learning"><path class="edge-line" d="M4 18H50"/><polygon class="edge-arrow" points="60 18 50 12 50 24"/></g>
+</svg><span>Bước tiếp theo</span></li>
+<li><svg class="flowmap legend-swatch" viewBox="0 0 64 36" width="64" height="36" aria-hidden="true">
+<g class="edge e-money p-learning"><path class="edge-rail" d="M4 18H50"/><path class="edge-inner" d="M4 18H50"/><polygon class="edge-arrow" points="60 18 50 12 50 24"/></g>
+</svg><span>Tiền</span></li>
+<li><svg class="flowmap legend-swatch" viewBox="0 0 64 36" width="64" height="36" aria-hidden="true">
+<g class="edge e-event p-learning"><path class="edge-line" d="M4 18H50"/><polygon class="edge-arrow" points="60 18 50 12 50 24"/></g>
+</svg><span>Thông báo cho phần khác</span></li>
+<li><svg class="flowmap legend-swatch" viewBox="0 0 64 36" width="64" height="36" aria-hidden="true">
+<g class="edge e-consent p-learning"><path class="edge-line" d="M4 18H50"/><polygon class="edge-arrow" points="60 18 50 12 50 24"/></g>
+</svg><span>Cần sự đồng ý</span></li>
+<li><svg class="flowmap legend-swatch" viewBox="0 0 64 36" width="64" height="36" aria-hidden="true">
+<g class="zone z-boundary"><rect class="zone-bg" x="3" y="3" width="58" height="30" rx="9"/></g>
+</svg><span>Dữ liệu của trẻ em ở lại bên trong</span></li>
+<li><svg class="flowmap legend-swatch" viewBox="0 0 64 36" width="64" height="36" aria-hidden="true">
+<circle class="node-status s-available" cx="32" cy="18" r="6"/>
+</svg><span>Đã có</span></li>
+<li><svg class="flowmap legend-swatch" viewBox="0 0 64 36" width="64" height="36" aria-hidden="true">
+<circle class="node-status s-in_development" cx="32" cy="18" r="6"/>
+</svg><span>Đang phát triển</span></li>
+<li><svg class="flowmap legend-swatch" viewBox="0 0 64 36" width="64" height="36" aria-hidden="true">
+<circle class="node-status s-planned" cx="32" cy="18" r="6"/>
+</svg><span>Dự kiến</span></li>
+</ul>
+</div>
+</div>
+</section>
+<section class="band">
+<div class="wide">
+<h2>Biểu tượng</h2>
+<h3>Con người và tổ chức</h3>
+<ul class="icon-grid">
+<li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 8 12 4l9.5 4-9.5 4z"/><path d="M6.5 10v4.5c0 1.7 2.5 3 5.5 3s5.5-1.3 5.5-3V10"/><path d="M21.5 8v5"/></svg>
+<a href="https://manolaz.github.io/synapse-edu-site/svg/icons/learner.svg"><code>learner</code></a></li>
+<li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M7 21v-1.5a5 5 0 0 1 10 0V21"/><path d="M10.5 4.3c.6.9 1.9 1.2 3 .6"/></svg>
+<a href="https://manolaz.github.io/synapse-edu-site/svg/icons/child.svg"><code>child</code></a></li>
+<li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8.5" cy="6.5" r="3"/><path d="M2.5 20.5v-1a6 6 0 0 1 9.5-4.9"/><circle cx="17" cy="11.5" r="2.3"/><path d="M13.3 20.5a3.7 3.7 0 0 1 7.4 0"/></svg>
+<a href="https://manolaz.github.io/synapse-edu-site/svg/icons/guardian.svg"><code>guardian</code></a></li>
+<li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="3.5" width="12" height="9" rx="1"/><path d="M8.5 12.5v4"/><circle cx="18.5" cy="9" r="2.5"/><path d="M14.5 21v-1.5a4 4 0 0 1 8 0V21"/><path d="M5.5 7h6M5.5 9.5h3.5"/></svg>
+<a href="https://manolaz.github.io/synapse-edu-site/svg/icons/teacher.svg"><code>teacher</code></a></li>
+<li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V2.8h6V4"/><path d="M9 10h6M9 14h6M9 18h3"/></svg>
+<a href="https://manolaz.github.io/synapse-edu-site/svg/icons/org-admin.svg"><code>org-admin</code></a></li>
+<li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 4l9 6.5"/><path d="M5 9.5V20h14V9.5"/><path d="M10 20v-5h4v5"/><path d="M2 20h20"/></svg>
+<a href="https://manolaz.github.io/synapse-edu-site/svg/icons/school.svg"><code>school</code></a></li>
+<li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5 5.5 4h13L20 9.5"/><path d="M4 9.5a2.7 2.7 0 0 0 5.3 0 2.7 2.7 0 0 0 5.4 0 2.7 2.7 0 0 0 5.3 0"/><path d="M5 12v8h14v-8"/><path d="M10 20v-4.5h4V20"/></svg>
+<a href="https://manolaz.github.io/synapse-edu-site/svg/icons/merchant.svg"><code>merchant</code></a></li>
+<li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg>
+<a href="https://manolaz.github.io/synapse-edu-site/svg/icons/affiliate.svg"><code>affiliate</code></a></li>
+<li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21V5.5L12 3v18"/><path d="M12 21V9l8 2.2V21"/><path d="M2 21h20"/><path d="M7 8h2M7 12h2M7 16h2M15 14h2M15 17.5h2"/></svg>
+<a href="https://manolaz.github.io/synapse-edu-site/svg/icons/employer.svg"><code>employer</code></a></li>
+<li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10" cy="10" r="6.5"/><path d="m20.5 20.5-5.9-5.9"/><circle cx="10" cy="8.6" r="1.9"/><path d="M6.8 13.6a3.6 3.6 0 0 1 6.4 0"/></svg>
+<a href="https://manolaz.github.io/synapse-edu-site/svg/icons/agency.svg"><code>agency</code></a></li>
+<li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 9.2c-1.1-1.8-4.3-1.7-4.3.9 0 2 4.3 4.6 4.3 4.6s4.3-2.6 4.3-4.6c0-2.6-3.2-2.7-4.3-.9z"/><path d="M3 15.5h3.2l3 2.2h4.3a1.6 1.6 0 0 1 0 3.2H9"/><path d="M3 21h11.5l6.5-4.5a1.6 1.6 0 0 0-2-2.5l-3.4 2"/></svg>
+<a href="https://manolaz.github.io/synapse-edu-site/svg/icons/foundation.svg"><code>foundation</code></a></li>
+<li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="2.6"/><circle cx="4.5" cy="12" r="2"/><circle cx="19" cy="5.5" r="2"/><circle cx="19" cy="18.5" r="2"/><path d="M6.5 12h2.9M14.1 10.4l3.4-3.4M14.1 13.6l3.4 3.4"/></svg>
+<a href="https://manolaz.github.io/synapse-edu-site/svg/icons/platform.svg"><code>platform</code></a></li>
+</ul>
+<h3>Học tập và trường học</h3>
+<ul class="icon-grid">
+<li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 5h6a3.5 3.5 0 0 1 3.5 3.5V20a2.8 2.8 0 0 0-2.8-2.8H2.5z"/><path d="M21.5 5h-6A3.5 3.5 0 0 0 12 8.5V20a2.8 2.8 0 0 1 2.8-2.8h6.7z"/></svg>
+<a href="https://manolaz.github.io/synapse-edu-site/svg/icons/lesson.svg"><code>lesson</code></a></li>
+<li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="6" width="13.5" height="12" rx="2"/><path d="m16 10.2 5.5-3v9.6l-5.5-3"/></svg>
+<a href="https://manolaz.github.io/synapse-edu-site/svg/icons/video.svg"><code>video</code></a></li>
+<li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 18.5a4.2 4.2 0 0 1-.7-8.3 5.8 5.8 0 0 1 11.1-1.4 4.8 4.8 0 0 1 .3 9.7z"/><path d="M12 11v5M9.8 13.8 12 16l2.2-2.2"/></svg>
+<a href="https://manolaz.github.io/synapse-edu-site/svg/icons/drive.svg"><code>drive</code></a></li>
+<li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16v12H9.5L4 20z"/><path d="m8.8 10 2.2 2.2 4.2-4.2"/></svg>
+<a href="https://manolaz.github.io/synapse-edu-site/svg/icons/review.svg"><code>review</code></a></li>
+<li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 12a8.5 8.5 0 0 1-12.4 7.5L3.5 20.5l1.1-4.2A8.5 8.5 0 1 1 20.5 12z"/><path d="M8.5 12h.01M12 12h.01M15.5 12h.01"/></svg>
+<a href="https://manolaz.github.io/synapse-edu-site/svg/icons/chat.svg"><code>chat</code></a></li>
+<li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 20h5v-4.5h4.5V11H17V6.5h4"/><path d="m18.5 4 2.5 2.5L18.5 9"/></svg>
+<a href="https://manolaz.github.io/synapse-edu-site/svg/icons/skill.svg"><code>skill</code></a></li>
+<li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 3.5v17h17"/><path d="m7.5 15 4-4.5 3 3 5-6"/></svg>
+<a href="https://manolaz.github.io/synapse-edu-site/svg/icons/chart.svg"><code>chart</code></a></li>
+<li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.2 2"/></svg>
+<a href="https://manolaz.github.io/synapse-edu-site/svg/icons/session.svg"><code>session</code></a></li>
+<li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4M7.5 14h3M13.5 14h3M7.5 17.5h3"/></svg>
+<a href="https://manolaz.github.io/synapse-edu-site/svg/icons/calendar.svg"><code>calendar</code></a></li>
+<li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8 12.3 2.8 2.8L16.5 9"/></svg>
+<a href="https://manolaz.github.io/synapse-edu-site/svg/icons/check.svg"><code>check</code></a></li>
+<li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 4h8v5a4 4 0 0 1-8 0z"/><path d="M8 5.5H5a3 3 0 0 0 3 4.3M16 5.5h3a3 3 0 0 1-3 4.3"/><path d="M12 13v4.5M8 21h8M9.5 17.5h5"/></svg>
+<a href="https://manolaz.github.io/synapse-edu-site/svg/icons/trophy.svg"><code>trophy</code></a></li>
+<li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="3.5" width="19" height="13" rx="1.5"/><path d="M6.5 8h11M6.5 11.5h6"/><circle cx="17" cy="16.5" r="2.5"/><path d="m15.6 18.6-.9 3.4 2.3-1.3 2.3 1.3-.9-3.4"/></svg>
+<a href="https://manolaz.github.io/synapse-edu-site/svg/icons/credential.svg"><code>credential</code></a></li>
+<li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="2"/><circle cx="8" cy="10.5" r="2"/><path d="M5 16a3 3 0 0 1 6 0"/><path d="M14 10h4.5M14 13.5h3.5"/></svg>
+<a href="https://manolaz.github.io/synapse-edu-site/svg/icons/id-card.svg"><code>id-card</code></a></li>
+</ul>
+<h3>Cửa hàng và nghề nghiệp</h3>
+<ul class="icon-grid">
+<li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2.8h8.5l4 4V21.2H6z"/><path d="M14.5 2.8v4h4"/><path d="M9 11.5h6.5M9 15h6.5M9 8h3"/></svg>
+<a href="https://manolaz.github.io/synapse-edu-site/svg/icons/invoice.svg"><code>invoice</code></a></li>
+<li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1.1 13H6.1z"/><path d="M9 10.5V6a3 3 0 0 1 6 0v4.5"/></svg>
+<a href="https://manolaz.github.io/synapse-edu-site/svg/icons/order.svg"><code>order</code></a></li>
+<li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7h18v3a2 2 0 0 0 0 4v3H3v-3a2 2 0 0 0 0-4z"/><path d="M14.5 7.5v1.5M14.5 11.2v1.6M14.5 15v1.5"/></svg>
+<a href="https://manolaz.github.io/synapse-edu-site/svg/icons/seat.svg"><code>seat</code></a></li>
+<li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m13.5 10.5 6.5-6.5"/><path d="m18.5 2.5 3 3"/><path d="M10.2 9.4c-1.3-1.3-3.6-1-4.9.6-.8 1-.6 2.1-1.6 2.8-1.7 1.3-1.5 4 .2 5.7s4.4 1.9 5.7.2c.7-1 1.8-.8 2.8-1.6 1.6-1.3 1.9-3.6.6-4.9z"/><circle cx="8.6" cy="15.4" r="1.3"/></svg>
+<a href="https://manolaz.github.io/synapse-edu-site/svg/icons/instrument.svg"><code>instrument</code></a></li>
+<li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 7.5c-2-2-7.5-1.5-7.5 4 0 4.2 3.2 9.5 5.3 9.5 1 0 1.4-.6 2.2-.6s1.2.6 2.2.6c2.1 0 5.3-5.3 5.3-9.5 0-5.5-5.5-6-7.5-4z"/><path d="M12 7.5c0-2.2 1.2-4 3.5-4.5"/></svg>
+<a href="https://manolaz.github.io/synapse-edu-site/svg/icons/food-lot.svg"><code>food-lot</code></a></li>
+<li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5.5h11.5V16H2z"/><path d="M13.5 9H18l3.5 3.8V16h-8"/><circle cx="6.5" cy="17.5" r="2"/><circle cx="17" cy="17.5" r="2"/></svg>
+<a href="https://manolaz.github.io/synapse-edu-site/svg/icons/delivery.svg"><code>delivery</code></a></li>
+<li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12V3.5h8.5L21 13l-8 8z"/><circle cx="7.5" cy="8" r="1.4"/></svg>
+<a href="https://manolaz.github.io/synapse-edu-site/svg/icons/token.svg"><code>token</code></a></li>
+<li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5.5A2.5 2.5 0 0 1 11.5 3h1A2.5 2.5 0 0 1 15 5.5V7"/><path d="M3 13h18M11 13v1.8h2V13"/></svg>
+<a href="https://manolaz.github.io/synapse-edu-site/svg/icons/job.svg"><code>job</code></a></li>
+</ul>
+<h3>Tiền</h3>
+<ul class="icon-grid">
+<li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7.5h16a2 2 0 0 1 2 2V18a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M3 7.5 15 3.5v4"/><circle cx="16.5" cy="13.8" r="1.1"/></svg>
+<a href="https://manolaz.github.io/synapse-edu-site/svg/icons/payout.svg"><code>payout</code></a></li>
+<li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="6" rx="7" ry="2.8"/><path d="M5 6v6c0 1.6 3.1 2.8 7 2.8s7-1.2 7-2.8V6"/><path d="M5 12v6c0 1.6 3.1 2.8 7 2.8s7-1.2 7-2.8v-6"/></svg>
+<a href="https://manolaz.github.io/synapse-edu-site/svg/icons/money.svg"><code>money</code></a></li>
+<li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9.5 12 4l9 5.5z"/><path d="M5 9.5V18M9.7 9.5V18M14.3 9.5V18M19 9.5V18M3 21h18"/></svg>
+<a href="https://manolaz.github.io/synapse-edu-site/svg/icons/bank.svg"><code>bank</code></a></li>
+<li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 3.5h6.5V10H3.5zM14 3.5h6.5V10H14zM3.5 14h6.5v6.5H3.5z"/><path d="M14 14h2.5v2.5H14zM18 18h2.5v2.5H18zM18 14h2.5M14 20.5h2.5"/></svg>
+<a href="https://manolaz.github.io/synapse-edu-site/svg/icons/qr.svg"><code>qr</code></a></li>
+</ul>
+<h3>Quy tắc và hệ thống</h3>
+<ul class="icon-grid">
+<li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 20 6v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6z"/><path d="m9 12 2.2 2.2L15.2 10"/></svg>
+<a href="https://manolaz.github.io/synapse-edu-site/svg/icons/shield.svg"><code>shield</code></a></li>
+<li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="10.5" width="14" height="10.5" rx="2"/><path d="M8 10.5V7a4 4 0 0 1 8 0v3.5"/><path d="M12 14.5v2.5"/></svg>
+<a href="https://manolaz.github.io/synapse-edu-site/svg/icons/lock.svg"><code>lock</code></a></li>
+<li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2.5 4.5 14H11l-1 7.5L18.5 10H12z"/></svg>
+<a href="https://manolaz.github.io/synapse-edu-site/svg/icons/bolt.svg"><code>bolt</code></a></li>
+<li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3a13.5 13.5 0 0 1 0 18 13.5 13.5 0 0 1 0-18z"/></svg>
+<a href="https://manolaz.github.io/synapse-edu-site/svg/icons/globe.svg"><code>globe</code></a></li>
+</ul>
+</div>
+</section>
+<section class="band">
+<div class="wide"><div class="prose">
+<h2 id="mot-ban-do-duoc-tao-the-nao">Một bản đồ được tạo thế nào</h2>
+<p>Một bản đồ gồm ba lớp, mỗi lớp có thể thay riêng:</p>
+<ol>
+<li><strong>Biểu tượng</strong>: mỗi biểu tượng là một tệp SVG nhỏ trong <code>static/svg/icons/</code>. Kích thước 24 x 24, nhận màu của chữ xung quanh và không có màu cố định, nên một tệp dùng được cho cả giao diện sáng và tối, trong bất kỳ ô nào.</li>
+<li><strong>Hình khối</strong>: các thành phần trong <code>templates/components/map.html</code>. <em>Nút</em> là một ô có biểu tượng, <em>làn</em> là dải của một tác nhân, <em>vùng</em> gom một phần sản phẩm, và <em>cạnh</em> là đường nối hai ô. Kiểu đường cho biết điều gì di chuyển: một bước, tiền, một thông báo cho phần khác, hay điều cần sự đồng ý của ai đó.</li>
+<li><strong>Dữ liệu luồng</strong>: mỗi bản đồ là một tệp TOML trong <code>data/flows/</code>, chỉ chứa các ô, vị trí và chữ của chúng theo từng ngôn ngữ.</li>
+</ol>
+<h2 id="them-mot-luong">Thêm một luồng</h2>
+<p>Sao chép <code>data/flows/kit.toml</code>, đặt cho mỗi ô một <code>id</code>, một <code>kind</code>, một <code>icon</code> và nhãn bằng tiếng Anh và tiếng Việt, rồi nối chúng bằng <code>[[edges]]</code>. Dấu <code>|</code> trong nhãn để xuống dòng. Sau đó thêm một trang:</p>
+<pre><code data-lang="md">+++
+title = &quot;Luồng mới của tôi&quot;
+description = &quot;Một câu mô tả.&quot;
+[extra]
+flow = &quot;my-new-flow&quot;
++++
+</code></pre>
+<p>Một đường trỏ đến ô không tồn tại sẽ dừng quá trình dựng trang kèm thông báo lỗi, nên bản đồ hỏng không bao giờ lên trang.</p>
+<h2 id="dung-ban-do-hoac-nhan-trang-thai-o-bat-ky-dau">Dùng bản đồ hoặc nhãn trạng thái ở bất kỳ đâu</h2>
+<p>Các thành phần dùng được trong mẫu trang và trong mọi trang Markdown:</p>
+<pre><code data-lang="jinja">{{ &lt;map.figure name=&quot;store-to-seat&quot; /&gt; }}
+{{ &lt;ui.status id=&quot;learning.review&quot; /&gt; }}
+{{ &lt;ui.feature_line part=&quot;commerce&quot; /&gt; }}
+</code></pre>
+<h2 id="them-mot-bieu-tuong">Thêm một biểu tượng</h2>
+<p>Vẽ trên lưới 24 x 24 với <code>stroke="currentColor"</code> và không tô màu, lưu thành <code>static/svg/icons/&lt;tên&gt;.svg</code>, rồi thêm vào <code>data/components.toml</code>. Bước kiểm tra trang sẽ báo lỗi nếu tệp và danh sách không khớp.</p>
+<h2 id="them-mot-phan-san-pham">Thêm một phần sản phẩm</h2>
+<p>Thêm vào <code>data/parts.toml</code>, đặt màu trong <code>static/css/map.css</code> và <code>static/css/site.css</code> (mỗi tệp một dòng, cho giao diện sáng và tối), và thêm một vùng cho phần đó trên bản đồ nghiệp vụ.</p>
+
+</div></div>
+</section>
+
+</main>
+<footer class="site-foot">
+<div class="wide">
+<div>
+<p>Synapse Edu đang được phát triển. Trạng thái tính năng được cập nhật trên trang lộ trình.</p>
+<p>Liên hệ: <a href="mailto:tristan@amoca.xyz">tristan@amoca.xyz</a></p>
+</div>
+<ul class="foot-links">
+<li><a href="https://manolaz.github.io/synapse-edu-site/vi/roadmap/">Lộ trình</a></li>
+<li><a href="https://manolaz.github.io/synapse-edu-site/vi/components/">Thành phần bản đồ</a></li>
+</ul>
+</div>
+</footer>
+<script src="https://manolaz.github.io/synapse-edu-site/js/site.js?h=64cf452db1c365668bb7" defer></script>
+</body>
+</html>

@@ -1,0 +1,289 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Requirements | Synapse Edu</title>
+<meta name="description" content="The rules every part of Synapse is built to keep, who each one protects, and where it is enforced.">
+<meta name="robots" content="noindex, nofollow"><link rel="canonical" href="https://manolaz.github.io/synapse-edu-site/data/requirements/">
+<link rel="alternate" hreflang="en" href="https://manolaz.github.io/synapse-edu-site/data/requirements/">
+<link rel="alternate" hreflang="vi" href="https://manolaz.github.io/synapse-edu-site/vi/data/requirements/">
+<script>
+  // Apply a remembered theme before first paint. Storage may be unavailable: then follow the system.
+  try { var t = localStorage.getItem("theme"); if (t === "light" || t === "dark") document.documentElement.setAttribute("data-theme", t); } catch (e) {}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="https://manolaz.github.io/synapse-edu-site/css/site.css?h=430a08c8f8319c3ee116">
+<link rel="stylesheet" href="https://manolaz.github.io/synapse-edu-site/css/map.css?h=99e954e39e436b785b22">
+<link rel="icon" href="https://manolaz.github.io/synapse-edu-site/svg/icons/platform.svg" type="image/svg+xml">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head">
+<div class="wide">
+<a class="brand" href="https://manolaz.github.io/synapse-edu-site/"><span class="brand-mark"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="2.6"/><circle cx="4.5" cy="12" r="2"/><circle cx="19" cy="5.5" r="2"/><circle cx="19" cy="18.5" r="2"/><path d="M6.5 12h2.9M14.1 10.4l3.4-3.4M14.1 13.6l3.4 3.4"/></svg>
+</span>Synapse Edu</a>
+<nav aria-label="Platform">
+<ul class="nav">
+<li><a href="https://manolaz.github.io/synapse-edu-site/platform/">Platform</a></li>
+<li><a href="https://manolaz.github.io/synapse-edu-site/solutions/">Who it&#39;s for</a></li>
+<li><a href="https://manolaz.github.io/synapse-edu-site/flows/">How it works</a></li>
+<li><a href="https://manolaz.github.io/synapse-edu-site/data/" aria-current="page">Data and rules</a></li>
+<li><a href="https://manolaz.github.io/synapse-edu-site/trust/">Trust and safety</a></li>
+<li><a href="https://manolaz.github.io/synapse-edu-site/roadmap/">Roadmap</a></li>
+</ul>
+</nav>
+<div class="tools">
+<a class="lang" href="https://manolaz.github.io/synapse-edu-site/vi/data/requirements/" hreflang="vi" lang="vi">Tiếng Việt</a>
+<button type="button" class="theme" data-theme-toggle hidden aria-label="Switch light or dark theme" title="Switch light or dark theme"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 3.5v17a8.5 8.5 0 0 0 0-17z" fill="currentColor"/></svg></button>
+</div>
+</div>
+</header>
+<p class="preview-note"><span class="wide">Preview: this site is being reviewed. Feature statuses and details may change.</span></p>
+<main id="main">
+
+<header class="page-head">
+<div class="wide">
+<p class="kicker"><a href="https://manolaz.github.io/synapse-edu-site/data/">Data and rules</a></p>
+<h1>Requirements</h1>
+<p class="lede">The rules every part of Synapse is built to keep, who each one protects, and where it is enforced.</p>
+</div>
+</header>
+<section class="band">
+<div class="wide">
+<ul class="how-legend">
+<li><span class="how how-database">Database</span>The database itself refuses a write that breaks the rule.</li>
+<li><span class="how how-both">Database and service</span>The database holds the structure; the services enforce the rest.</li>
+<li><span class="how how-service">Service</span>The services check it; these services are still being built.</li>
+<li><span class="how how-process">Process</span>How we work; not something software checks.</li>
+</ul>
+</div>
+</section>
+<section class="band">
+<div class="wide">
+<ol class="reqs">
+<li class="req" id="r1">
+<div class="req-head"><span class="rule-id">R1</span><h2>Each organization&#39;s data is kept apart</h2><span class="how how-both">Database and service</span></div>
+<p>One organization can never read another&#39;s records. Every request is scoped to one organization, and every service is refused on tables outside its part. Tests prove both for every service.</p>
+<dl class="req-meta">
+<dt>Protects</dt>
+<dd><span class="who"><span class="who-chip who-system">Everyone</span></span></dd>
+<dt>Kept in</dt>
+<dd><a class="area-chip p-platform" href="https://manolaz.github.io/synapse-edu-site/data/shared/">Shared services and analytics</a><a class="area-chip p-platform" href="https://manolaz.github.io/synapse-edu-site/data/identity/">Accounts and organizations</a><a class="area-chip p-school" href="https://manolaz.github.io/synapse-edu-site/data/school-records/">School records</a></dd>
+</dl>
+</li>
+<li class="req" id="r2">
+<div class="req-head"><span class="rule-id">R2</span><h2>Children&#39;s data stays in the school</h2><span class="how how-both">Database and service</span></div>
+<p>Nothing about a child leaves the school&#39;s protected records: not in the store, careers, logs, analytics, error reports, usage counts, notification text, email subjects or links.</p>
+<p class="req-note"><strong>Open:</strong> Two known gaps are open in the design review: a child&#39;s login account sits with other accounts, and one monthly usage table counts members by account. Both are scheduled to be fixed before launch.</p>
+<dl class="req-meta">
+<dt>Protects</dt>
+<dd><span class="who"><a class="who-chip" href="https://manolaz.github.io/synapse-edu-site/solutions/child/">Child learners</a><a class="who-chip" href="https://manolaz.github.io/synapse-edu-site/solutions/guardian/">Parents and guardians</a></span></dd>
+<dt>Kept in</dt>
+<dd><a class="area-chip p-school" href="https://manolaz.github.io/synapse-edu-site/data/school-records/">School records</a><a class="area-chip p-learning" href="https://manolaz.github.io/synapse-edu-site/data/courses/">Courses and lessons</a><a class="area-chip p-learning" href="https://manolaz.github.io/synapse-edu-site/data/learning-records/">Learning records</a><a class="area-chip p-learning" href="https://manolaz.github.io/synapse-edu-site/data/competitions/">Competitions</a><a class="area-chip p-platform" href="https://manolaz.github.io/synapse-edu-site/data/usage/">Usage and costs</a><a class="area-chip p-platform" href="https://manolaz.github.io/synapse-edu-site/data/identity/">Accounts and organizations</a></dd>
+</dl>
+</li>
+<li class="req" id="r3">
+<div class="req-head"><span class="rule-id">R3</span><h2>Published things are never edited in place</h2><span class="how how-database">Database</span></div>
+<p>A published lesson, score or report card changes only through a new version, a correction that records the reason, or a replacement card. The ledger and attendance marks only grow.</p>
+<dl class="req-meta">
+<dt>Protects</dt>
+<dd><span class="who"><span class="who-chip who-system">Everyone</span></span></dd>
+<dt>Kept in</dt>
+<dd><a class="area-chip p-school" href="https://manolaz.github.io/synapse-edu-site/data/school-records/">School records</a><a class="area-chip p-learning" href="https://manolaz.github.io/synapse-edu-site/data/courses/">Courses and lessons</a><a class="area-chip p-learning" href="https://manolaz.github.io/synapse-edu-site/data/learning-records/">Learning records</a><a class="area-chip p-platform" href="https://manolaz.github.io/synapse-edu-site/data/money/">Money</a></dd>
+</dl>
+</li>
+<li class="req" id="r4">
+<div class="req-head"><span class="rule-id">R4</span><h2>The narrowest Google Drive access</h2><span class="how how-service">Service</span></div>
+<p>Synapse asks only for the files a learner picks. Sign-in tokens are encrypted, and learner videos are never downloaded or copied into our storage.</p>
+<dl class="req-meta">
+<dt>Protects</dt>
+<dd><span class="who"><a class="who-chip" href="https://manolaz.github.io/synapse-edu-site/solutions/child/">Child learners</a><a class="who-chip" href="https://manolaz.github.io/synapse-edu-site/solutions/adult-learner/">Adult learners</a><a class="who-chip" href="https://manolaz.github.io/synapse-edu-site/solutions/guardian/">Parents and guardians</a></span></dd>
+<dt>Kept in</dt>
+<dd><a class="area-chip p-learning" href="https://manolaz.github.io/synapse-edu-site/data/learning-records/">Learning records</a></dd>
+</dl>
+</li>
+<li class="req" id="r5">
+<div class="req-head"><span class="rule-id">R5</span><h2>No private teacher–child conversations</h2><span class="how how-both">Database and service</span></div>
+<p>Every message thread with a minor is visible to their guardians and to the organization&#39;s safeguarding staff.</p>
+<dl class="req-meta">
+<dt>Protects</dt>
+<dd><span class="who"><a class="who-chip" href="https://manolaz.github.io/synapse-edu-site/solutions/child/">Child learners</a><a class="who-chip" href="https://manolaz.github.io/synapse-edu-site/solutions/guardian/">Parents and guardians</a></span></dd>
+<dt>Kept in</dt>
+<dd><a class="area-chip p-school" href="https://manolaz.github.io/synapse-edu-site/data/school-records/">School records</a></dd>
+</dl>
+</li>
+<li class="req" id="r6">
+<div class="req-head"><span class="rule-id">R6</span><h2>Consent before recording</h2><span class="how how-service">Service</span></div>
+<p>A child cannot submit video or audio until the legal representative has agreed, and the child too from the country&#39;s assent age (7 in the Vietnam pack). An unknown age counts as old enough to be asked.</p>
+<dl class="req-meta">
+<dt>Protects</dt>
+<dd><span class="who"><a class="who-chip" href="https://manolaz.github.io/synapse-edu-site/solutions/child/">Child learners</a><a class="who-chip" href="https://manolaz.github.io/synapse-edu-site/solutions/guardian/">Parents and guardians</a></span></dd>
+<dt>Kept in</dt>
+<dd><a class="area-chip p-school" href="https://manolaz.github.io/synapse-edu-site/data/school-records/">School records</a><a class="area-chip p-learning" href="https://manolaz.github.io/synapse-edu-site/data/learning-records/">Learning records</a></dd>
+</dl>
+</li>
+<li class="req" id="r7">
+<div class="req-head"><span class="rule-id">R7</span><h2>Money is exact, per currency</h2><span class="how how-database">Database</span></div>
+<p>Amounts are whole numbers in each currency&#39;s smallest unit. Every amount names its currency, amounts in different currencies are never added, exchange rates are for display only, and the ledger only grows.</p>
+<dl class="req-meta">
+<dt>Protects</dt>
+<dd><span class="who"><span class="who-chip who-system">Everyone</span></span></dd>
+<dt>Kept in</dt>
+<dd><a class="area-chip p-platform" href="https://manolaz.github.io/synapse-edu-site/data/money/">Money</a><a class="area-chip p-school" href="https://manolaz.github.io/synapse-edu-site/data/school-records/">School records</a><a class="area-chip p-commerce" href="https://manolaz.github.io/synapse-edu-site/data/affiliates/">Affiliates</a></dd>
+</dl>
+</li>
+<li class="req" id="r8">
+<div class="req-head"><span class="rule-id">R8</span><h2>Secrets never in the code</h2><span class="how how-process">Process</span></div>
+<p>Passwords, keys and tokens are never stored in the source code repository.</p>
+<dl class="req-meta">
+<dt>Protects</dt>
+<dd><span class="who"><span class="who-chip who-system">Everyone</span></span></dd>
+<dt>Kept in</dt>
+<dd><a class="area-chip p-platform" href="https://manolaz.github.io/synapse-edu-site/data/shared/">Shared services and analytics</a></dd>
+</dl>
+</li>
+<li class="req" id="r9">
+<div class="req-head"><span class="rule-id">R9</span><h2>Food is traceable</h2><span class="how how-both">Database and service</span></div>
+<p>Every food or drink order line records the stock lots it shipped from, so a recall finds every buyer in one search. A lot is never shipped inside its minimum remaining shelf life.</p>
+<dl class="req-meta">
+<dt>Protects</dt>
+<dd><span class="who"><a class="who-chip" href="https://manolaz.github.io/synapse-edu-site/solutions/guardian/">Parents and guardians</a><a class="who-chip" href="https://manolaz.github.io/synapse-edu-site/solutions/child/">Child learners</a><a class="who-chip" href="https://manolaz.github.io/synapse-edu-site/solutions/adult-learner/">Adult learners</a><a class="who-chip" href="https://manolaz.github.io/synapse-edu-site/solutions/merchant/">Partner merchants</a></span></dd>
+<dt>Kept in</dt>
+<dd><a class="area-chip p-commerce" href="https://manolaz.github.io/synapse-edu-site/data/store/">Store</a></dd>
+</dl>
+</li>
+<li class="req" id="r10">
+<div class="req-head"><span class="rule-id">R10</span><h2>No food on sale without paperwork</h2><span class="how how-database">Database</span></div>
+<p>A food or drink product cannot go live without the documents its country requires and a passed listing review. Expired documents suspend the listing automatically.</p>
+<dl class="req-meta">
+<dt>Protects</dt>
+<dd><span class="who"><a class="who-chip" href="https://manolaz.github.io/synapse-edu-site/solutions/guardian/">Parents and guardians</a><a class="who-chip" href="https://manolaz.github.io/synapse-edu-site/solutions/child/">Child learners</a><a class="who-chip" href="https://manolaz.github.io/synapse-edu-site/solutions/adult-learner/">Adult learners</a></span></dd>
+<dt>Kept in</dt>
+<dd><a class="area-chip p-commerce" href="https://manolaz.github.io/synapse-edu-site/data/store/">Store</a><a class="area-chip p-platform" href="https://manolaz.github.io/synapse-edu-site/data/country/">Country rules</a></dd>
+</dl>
+</li>
+<li class="req" id="r11">
+<div class="req-head"><span class="rule-id">R11</span><h2>Only adults check out</h2><span class="how how-service">Service</span></div>
+<p>Children can browse what their school allows but cannot buy. Guardians buy for children.</p>
+<dl class="req-meta">
+<dt>Protects</dt>
+<dd><span class="who"><a class="who-chip" href="https://manolaz.github.io/synapse-edu-site/solutions/child/">Child learners</a><a class="who-chip" href="https://manolaz.github.io/synapse-edu-site/solutions/guardian/">Parents and guardians</a></span></dd>
+<dt>Kept in</dt>
+<dd><a class="area-chip p-commerce" href="https://manolaz.github.io/synapse-edu-site/data/store/">Store</a></dd>
+</dl>
+</li>
+<li class="req" id="r12">
+<div class="req-head"><span class="rule-id">R12</span><h2>School deliveries use codes, not names</h2><span class="how how-both">Database and service</span></div>
+<p>An order delivered to a school carries an opaque code. The store never records which child or class it is for.</p>
+<dl class="req-meta">
+<dt>Protects</dt>
+<dd><span class="who"><a class="who-chip" href="https://manolaz.github.io/synapse-edu-site/solutions/child/">Child learners</a><a class="who-chip" href="https://manolaz.github.io/synapse-edu-site/solutions/guardian/">Parents and guardians</a></span></dd>
+<dt>Kept in</dt>
+<dd><a class="area-chip p-commerce" href="https://manolaz.github.io/synapse-edu-site/data/store/">Store</a><a class="area-chip p-school" href="https://manolaz.github.io/synapse-edu-site/data/school-records/">School records</a></dd>
+</dl>
+</li>
+<li class="req" id="r14">
+<div class="req-head"><span class="rule-id">R14</span><h2>Every request is counted</h2><span class="how how-service">Service</span></div>
+<p>Every request to the database is counted by organization, role and feature, so each organization&#39;s cost can be reported fairly.</p>
+<dl class="req-meta">
+<dt>Protects</dt>
+<dd><span class="who"><a class="who-chip" href="https://manolaz.github.io/synapse-edu-site/solutions/org-admin/">School owners and administrators</a></span></dd>
+<dt>Kept in</dt>
+<dd><a class="area-chip p-platform" href="https://manolaz.github.io/synapse-edu-site/data/usage/">Usage and costs</a></dd>
+</dl>
+</li>
+<li class="req" id="r15">
+<div class="req-head"><span class="rule-id">R15</span><h2>Usage by role, never per child</h2><span class="how how-service">Service</span></div>
+<p>Cost and usage reports show teachers, students and guardians as groups, never one person.</p>
+<p class="req-note"><strong>Open:</strong> Open in the design review: the monthly active-member count currently keeps one row per account; it will count without naming anyone.</p>
+<dl class="req-meta">
+<dt>Protects</dt>
+<dd><span class="who"><a class="who-chip" href="https://manolaz.github.io/synapse-edu-site/solutions/child/">Child learners</a><a class="who-chip" href="https://manolaz.github.io/synapse-edu-site/solutions/guardian/">Parents and guardians</a><a class="who-chip" href="https://manolaz.github.io/synapse-edu-site/solutions/teacher/">Teachers</a></span></dd>
+<dt>Kept in</dt>
+<dd><a class="area-chip p-platform" href="https://manolaz.github.io/synapse-edu-site/data/usage/">Usage and costs</a></dd>
+</dl>
+</li>
+<li class="req" id="r13">
+<div class="req-head"><span class="rule-id">R13</span><h2>Each school sets its shopping rules</h2><span class="how how-service">Service</span></div>
+<p>In a school&#39;s context the store follows that school&#39;s rules. By default only instruments and accessories are shown, unhealthy food and sugary drinks are hidden, and there is no commission on food or drink.</p>
+<dl class="req-meta">
+<dt>Protects</dt>
+<dd><span class="who"><a class="who-chip" href="https://manolaz.github.io/synapse-edu-site/solutions/child/">Child learners</a><a class="who-chip" href="https://manolaz.github.io/synapse-edu-site/solutions/guardian/">Parents and guardians</a><a class="who-chip" href="https://manolaz.github.io/synapse-edu-site/solutions/org-admin/">School owners and administrators</a></span></dd>
+<dt>Kept in</dt>
+<dd><a class="area-chip p-platform" href="https://manolaz.github.io/synapse-edu-site/data/identity/">Accounts and organizations</a><a class="area-chip p-commerce" href="https://manolaz.github.io/synapse-edu-site/data/store/">Store</a><a class="area-chip p-commerce" href="https://manolaz.github.io/synapse-edu-site/data/affiliates/">Affiliates</a></dd>
+</dl>
+</li>
+<li class="req" id="r16">
+<div class="req-head"><span class="rule-id">R16</span><h2>Courses are bought as seats</h2><span class="how how-both">Database and service</span></div>
+<p>The store records who paid, never who learns. A paid course becomes seats at the selling organization; a learner is attached only when the buyer claims a seat or a guardian assigns it.</p>
+<dl class="req-meta">
+<dt>Protects</dt>
+<dd><span class="who"><a class="who-chip" href="https://manolaz.github.io/synapse-edu-site/solutions/child/">Child learners</a><a class="who-chip" href="https://manolaz.github.io/synapse-edu-site/solutions/guardian/">Parents and guardians</a><a class="who-chip" href="https://manolaz.github.io/synapse-edu-site/solutions/adult-learner/">Adult learners</a></span></dd>
+<dt>Kept in</dt>
+<dd><a class="area-chip p-market" href="https://manolaz.github.io/synapse-edu-site/data/marketplace/">Course marketplace</a><a class="area-chip p-commerce" href="https://manolaz.github.io/synapse-edu-site/data/store/">Store</a><a class="area-chip p-school" href="https://manolaz.github.io/synapse-edu-site/data/school-records/">School records</a></dd>
+</dl>
+</li>
+<li class="req" id="r17">
+<div class="req-head"><span class="rule-id">R17</span><h2>Careers is for adults only</h2><span class="how how-database">Database</span></div>
+<p>A careers profile cannot exist until the person has confirmed they are of careers age and the school has answered that they are not a minor learner; an unknown answer counts as a minor. Credentials leave a school only for adults who share them.</p>
+<dl class="req-meta">
+<dt>Protects</dt>
+<dd><span class="who"><a class="who-chip" href="https://manolaz.github.io/synapse-edu-site/solutions/child/">Child learners</a><a class="who-chip" href="https://manolaz.github.io/synapse-edu-site/solutions/adult-learner/">Adult learners</a></span></dd>
+<dt>Kept in</dt>
+<dd><a class="area-chip p-careers" href="https://manolaz.github.io/synapse-edu-site/data/careers/">Careers</a><a class="area-chip p-school" href="https://manolaz.github.io/synapse-edu-site/data/school-records/">School records</a></dd>
+</dl>
+</li>
+<li class="req" id="r18">
+<div class="req-head"><span class="rule-id">R18</span><h2>Candidates decide what employers see</h2><span class="how how-service">Service</span></div>
+<p>Nothing about a candidate reaches an employer, agency or referrer until the candidate accepts. Contact details are never shown, and an application carries a frozen copy of what was sent.</p>
+<dl class="req-meta">
+<dt>Protects</dt>
+<dd><span class="who"><a class="who-chip" href="https://manolaz.github.io/synapse-edu-site/solutions/adult-learner/">Adult learners</a></span></dd>
+<dt>Kept in</dt>
+<dd><a class="area-chip p-careers" href="https://manolaz.github.io/synapse-edu-site/data/careers/">Careers</a></dd>
+</dl>
+</li>
+<li class="req" id="r19">
+<div class="req-head"><span class="rule-id">R19</span><h2>One owner per hire</h2><span class="how how-database">Database</span></div>
+<p>The first valid source for an employer and a candidate holds the hire for the ownership window. A bounty and an agency fee are never both owed for one hire.</p>
+<dl class="req-meta">
+<dt>Protects</dt>
+<dd><span class="who"><a class="who-chip" href="https://manolaz.github.io/synapse-edu-site/solutions/employer/">Employers</a><a class="who-chip" href="https://manolaz.github.io/synapse-edu-site/solutions/agency/">Recruitment agencies</a><a class="who-chip" href="https://manolaz.github.io/synapse-edu-site/solutions/referrer/">Referrers</a></span></dd>
+<dt>Kept in</dt>
+<dd><a class="area-chip p-careers" href="https://manolaz.github.io/synapse-edu-site/data/careers/">Careers</a></dd>
+</dl>
+</li>
+<li class="req" id="r20">
+<div class="req-head"><span class="rule-id">R20</span><h2>Laws are data</h2><span class="how how-database">Database</span></div>
+<p>Anything that differs by country (ages, consent, tax, documents, identity checks, official schemes, the school week) is kept as versioned data with its legal source. A country stays closed until its pack is complete.</p>
+<dl class="req-meta">
+<dt>Protects</dt>
+<dd><span class="who"><span class="who-chip who-system">Everyone</span></span></dd>
+<dt>Kept in</dt>
+<dd><a class="area-chip p-platform" href="https://manolaz.github.io/synapse-edu-site/data/country/">Country rules</a></dd>
+</dl>
+</li>
+</ol>
+</div>
+</section>
+
+</main>
+<footer class="site-foot">
+<div class="wide">
+<div>
+<p>Synapse Edu is in development. Feature statuses are kept up to date on the roadmap.</p>
+<p>Contact: <a href="mailto:tristan@amoca.xyz">tristan@amoca.xyz</a></p>
+</div>
+<ul class="foot-links">
+<li><a href="https://manolaz.github.io/synapse-edu-site/roadmap/">Roadmap</a></li>
+<li><a href="https://manolaz.github.io/synapse-edu-site/components/">Map components</a></li>
+</ul>
+</div>
+</footer>
+<script src="https://manolaz.github.io/synapse-edu-site/js/site.js?h=64cf452db1c365668bb7" defer></script>
+</body>
+</html>

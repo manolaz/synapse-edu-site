@@ -1,0 +1,136 @@
+/* Business flow maps. Self-contained: the "Download SVG" button embeds this file in the SVG,
+   so every token the maps use is defined on .flowmap itself, not on :root.
+   Part colours: .p-<part> sets --c. Shapes: .n-<kind>, .e-<style>, .z-<kind>, .s-<status>. */
+
+.flowmap {
+  --ink: #18233d;
+  --muted: #59637c;
+  --paper: #ffffff;
+  --grid: #e8edf5;
+  --rule: #cfd7e4;
+  --school: #2b59c3;
+  --learning: #0d8668;
+  --commerce: #b8660f;
+  --market: #7748b8;
+  --careers: #bd3260;
+  --platform: #4c586b;
+  --outside: #7a8494;
+  --available: #1c8a4a;
+  --in_development: #c08400;
+  --planned: #8e98a8;
+  --on-dot: #ffffff;
+  font-family: "Be Vietnam Pro", system-ui, -apple-system, "Segoe UI", sans-serif;
+  color: var(--ink);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .flowmap {
+    --ink: #e6ebf5;
+    --muted: #9ca8be;
+    --paper: #131c2e;
+    --grid: #1c2740;
+    --rule: #33405a;
+    --school: #7c9cf0;
+    --learning: #3fc29c;
+    --commerce: #e8a04f;
+    --market: #b392ec;
+    --careers: #f07aa0;
+    --platform: #9fabbf;
+    --outside: #8b96a8;
+    --available: #4cc982;
+    --in_development: #f0b93a;
+    --planned: #7d889b;
+    --on-dot: #0e1524;
+  }
+}
+:root[data-theme="dark"] .flowmap {
+  --ink: #e6ebf5;
+  --muted: #9ca8be;
+  --paper: #131c2e;
+  --grid: #1c2740;
+  --rule: #33405a;
+  --school: #7c9cf0;
+  --learning: #3fc29c;
+  --commerce: #e8a04f;
+  --market: #b392ec;
+  --careers: #f07aa0;
+  --platform: #9fabbf;
+  --outside: #8b96a8;
+  --available: #4cc982;
+  --in_development: #f0b93a;
+  --planned: #7d889b;
+  --on-dot: #0e1524;
+}
+
+.flowmap .p-school { --c: var(--school); }
+.flowmap .p-learning { --c: var(--learning); }
+.flowmap .p-commerce { --c: var(--commerce); }
+.flowmap .p-market { --c: var(--market); }
+.flowmap .p-careers { --c: var(--careers); }
+.flowmap .p-platform { --c: var(--platform); }
+.flowmap .p-outside { --c: var(--outside); }
+
+/* Paper and grid */
+.flowmap .map-paper { fill: var(--paper); }
+.flowmap .map-grid { fill: none; stroke: var(--grid); stroke-width: 1; }
+
+/* Lanes */
+.flowmap .lane-bg { fill: var(--paper); fill-opacity: 0.55; stroke: var(--rule); stroke-width: 1; }
+.flowmap .lane-tab { fill: var(--c); }
+.flowmap .lane-label { fill: var(--muted); font-size: 12.5px; font-weight: 700; }
+
+/* Zones */
+.flowmap .z-cluster .zone-bg { fill: color-mix(in srgb, var(--c) 6%, var(--paper)); stroke: color-mix(in srgb, var(--c) 40%, var(--paper)); stroke-width: 1.5; }
+.flowmap .z-strip .zone-bg { fill: color-mix(in srgb, var(--c) 8%, var(--paper)); stroke: var(--rule); stroke-width: 1; stroke-dasharray: 6 5; }
+.flowmap .z-boundary .zone-bg { fill: none; stroke: var(--ink); stroke-opacity: 0.55; stroke-width: 1.5; stroke-dasharray: 7 6; }
+.flowmap .zone .map-icon { color: var(--c); }
+.flowmap .z-boundary .map-icon { color: var(--ink); opacity: 0.75; }
+.flowmap .zone-title { fill: var(--c); font-size: 16px; font-weight: 700; }
+.flowmap .z-strip .zone-title { fill: var(--muted); font-size: 13px; }
+.flowmap .zone-note { fill: var(--ink); fill-opacity: 0.8; font-size: 12px; font-weight: 600; font-style: italic; }
+
+/* Nodes */
+.flowmap .node-box { fill: var(--paper); stroke: color-mix(in srgb, var(--c) 50%, var(--rule)); stroke-width: 1.5; }
+.flowmap .node-dot { fill: var(--c); }
+.flowmap .node .map-icon { color: var(--on-dot); }
+.flowmap .node-label { fill: var(--ink); font-size: 13px; font-weight: 600; }
+.flowmap .node-sub { fill: var(--muted); font-size: 11px; }
+
+.flowmap .n-actor .node-box { stroke: var(--c); stroke-width: 2; }
+.flowmap .n-gate .node-box { stroke: var(--ink); stroke-width: 2; }
+.flowmap .n-gate .node-dot { fill: var(--ink); }
+.flowmap .n-money .node-box { fill: color-mix(in srgb, var(--c) 10%, var(--paper)); stroke: var(--c); stroke-width: 2; stroke-dasharray: 2 3; }
+.flowmap .n-event .node-box { fill: color-mix(in srgb, var(--c) 12%, var(--paper)); stroke: var(--c); }
+.flowmap .n-external .node-box { stroke: var(--outside); stroke-dasharray: 5 4; }
+.flowmap .n-external .node-dot { fill: var(--paper); stroke: var(--outside); stroke-width: 1.5; }
+.flowmap .n-external .map-icon { color: var(--outside); }
+
+.flowmap .node-step circle { fill: var(--ink); }
+.flowmap .node-step text { fill: var(--paper); font-size: 11px; font-weight: 700; text-anchor: middle; }
+
+.flowmap .node-status { stroke-width: 2; }
+.flowmap .s-available { fill: var(--available); stroke: var(--available); }
+.flowmap .s-in_development { fill: var(--in_development); stroke: var(--in_development); }
+.flowmap .s-planned { fill: var(--paper); stroke: var(--planned); }
+
+/* Edges: colour says which part, the line pattern says what moves */
+.flowmap .edge-line,
+.flowmap .edge-rail,
+.flowmap .edge-inner { fill: none; stroke-linecap: round; stroke-linejoin: round; }
+.flowmap .edge-line { stroke: var(--c); stroke-width: 3.5; }
+.flowmap .e-event .edge-line { stroke-dasharray: 9 6; stroke-linecap: butt; }
+.flowmap .e-consent .edge-line { stroke-dasharray: 0.5 7; stroke-width: 4.5; }
+.flowmap .edge-rail { stroke: var(--c); stroke-width: 7; }
+.flowmap .edge-inner { stroke: var(--paper); stroke-width: 2.5; }
+.flowmap .edge-arrow { fill: var(--c); }
+.flowmap .edge-tag rect { fill: var(--paper); stroke: var(--c); stroke-width: 1.25; }
+.flowmap .edge-tag text { fill: var(--ink); font-size: 11px; font-weight: 600; text-anchor: middle; }
+
+/* Links inside a map */
+.flowmap .map-link { cursor: pointer; }
+.flowmap .map-link:hover .zone-title,
+.flowmap .map-link:focus-visible .zone-title { text-decoration: underline; }
+.flowmap .map-link:hover .node-box { stroke-width: 2.5; }
+.flowmap .map-link:focus { outline: none; }
+.flowmap .map-link:focus-visible .node-box,
+.flowmap .map-link:focus-visible .zone-title { stroke: var(--ink); stroke-width: 3; }

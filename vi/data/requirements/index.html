@@ -1,0 +1,289 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Yêu cầu | Synapse Edu</title>
+<meta name="description" content="Những quy tắc mọi phần của Synapse được xây dựng để tuân thủ, mỗi quy tắc bảo vệ ai và được thực thi ở đâu.">
+<meta name="robots" content="noindex, nofollow"><link rel="canonical" href="https://manolaz.github.io/synapse-edu-site/vi/data/requirements/">
+<link rel="alternate" hreflang="en" href="https://manolaz.github.io/synapse-edu-site/data/requirements/">
+<link rel="alternate" hreflang="vi" href="https://manolaz.github.io/synapse-edu-site/vi/data/requirements/">
+<script>
+  // Apply a remembered theme before first paint. Storage may be unavailable: then follow the system.
+  try { var t = localStorage.getItem("theme"); if (t === "light" || t === "dark") document.documentElement.setAttribute("data-theme", t); } catch (e) {}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="https://manolaz.github.io/synapse-edu-site/css/site.css?h=430a08c8f8319c3ee116">
+<link rel="stylesheet" href="https://manolaz.github.io/synapse-edu-site/css/map.css?h=99e954e39e436b785b22">
+<link rel="icon" href="https://manolaz.github.io/synapse-edu-site/svg/icons/platform.svg" type="image/svg+xml">
+</head>
+<body>
+<a class="skip" href="#main">Chuyển đến nội dung</a>
+<header class="site-head">
+<div class="wide">
+<a class="brand" href="https://manolaz.github.io/synapse-edu-site/vi/"><span class="brand-mark"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="2.6"/><circle cx="4.5" cy="12" r="2"/><circle cx="19" cy="5.5" r="2"/><circle cx="19" cy="18.5" r="2"/><path d="M6.5 12h2.9M14.1 10.4l3.4-3.4M14.1 13.6l3.4 3.4"/></svg>
+</span>Synapse Edu</a>
+<nav aria-label="Nền tảng">
+<ul class="nav">
+<li><a href="https://manolaz.github.io/synapse-edu-site/vi/platform/">Nền tảng</a></li>
+<li><a href="https://manolaz.github.io/synapse-edu-site/vi/solutions/">Dành cho ai</a></li>
+<li><a href="https://manolaz.github.io/synapse-edu-site/vi/flows/">Cách hoạt động</a></li>
+<li><a href="https://manolaz.github.io/synapse-edu-site/vi/data/" aria-current="page">Dữ liệu và quy tắc</a></li>
+<li><a href="https://manolaz.github.io/synapse-edu-site/vi/trust/">An toàn và tin cậy</a></li>
+<li><a href="https://manolaz.github.io/synapse-edu-site/vi/roadmap/">Lộ trình</a></li>
+</ul>
+</nav>
+<div class="tools">
+<a class="lang" href="https://manolaz.github.io/synapse-edu-site/data/requirements/" hreflang="en" lang="en">English</a>
+<button type="button" class="theme" data-theme-toggle hidden aria-label="Chuyển giao diện sáng hoặc tối" title="Chuyển giao diện sáng hoặc tối"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 3.5v17a8.5 8.5 0 0 0 0-17z" fill="currentColor"/></svg></button>
+</div>
+</div>
+</header>
+<p class="preview-note"><span class="wide">Bản xem trước: trang đang được rà soát. Trạng thái tính năng và chi tiết có thể thay đổi.</span></p>
+<main id="main">
+
+<header class="page-head">
+<div class="wide">
+<p class="kicker"><a href="https://manolaz.github.io/synapse-edu-site/vi/data/">Dữ liệu và quy tắc</a></p>
+<h1>Yêu cầu</h1>
+<p class="lede">Những quy tắc mọi phần của Synapse được xây dựng để tuân thủ, mỗi quy tắc bảo vệ ai và được thực thi ở đâu.</p>
+</div>
+</header>
+<section class="band">
+<div class="wide">
+<ul class="how-legend">
+<li><span class="how how-database">Cơ sở dữ liệu</span>Chính cơ sở dữ liệu từ chối mọi thao tác ghi vi phạm quy tắc.</li>
+<li><span class="how how-both">Cơ sở dữ liệu và dịch vụ</span>Cơ sở dữ liệu giữ cấu trúc; các dịch vụ thực thi phần còn lại.</li>
+<li><span class="how how-service">Dịch vụ</span>Các dịch vụ kiểm tra; những dịch vụ này đang được xây dựng.</li>
+<li><span class="how how-process">Quy trình</span>Cách chúng tôi làm việc; không phải điều phần mềm kiểm tra.</li>
+</ul>
+</div>
+</section>
+<section class="band">
+<div class="wide">
+<ol class="reqs">
+<li class="req" id="r1">
+<div class="req-head"><span class="rule-id">R1</span><h2>Dữ liệu của mỗi tổ chức được tách riêng</h2><span class="how how-both">Cơ sở dữ liệu và dịch vụ</span></div>
+<p>Một tổ chức không bao giờ đọc được dữ liệu của tổ chức khác. Mỗi yêu cầu chỉ trong phạm vi một tổ chức, và mỗi dịch vụ bị từ chối với các bảng ngoài phần của nó. Các bài kiểm thử chứng minh cả hai điều này cho từng dịch vụ.</p>
+<dl class="req-meta">
+<dt>Bảo vệ</dt>
+<dd><span class="who"><span class="who-chip who-system">Mọi người</span></span></dd>
+<dt>Được giữ trong</dt>
+<dd><a class="area-chip p-platform" href="https://manolaz.github.io/synapse-edu-site/vi/data/shared/">Dịch vụ dùng chung và phân tích</a><a class="area-chip p-platform" href="https://manolaz.github.io/synapse-edu-site/vi/data/identity/">Tài khoản và tổ chức</a><a class="area-chip p-school" href="https://manolaz.github.io/synapse-edu-site/vi/data/school-records/">Hồ sơ nhà trường</a></dd>
+</dl>
+</li>
+<li class="req" id="r2">
+<div class="req-head"><span class="rule-id">R2</span><h2>Dữ liệu của trẻ em ở lại trong nhà trường</h2><span class="how how-both">Cơ sở dữ liệu và dịch vụ</span></div>
+<p>Không thông tin nào về trẻ rời khỏi hồ sơ được bảo vệ của nhà trường: không ở cửa hàng, phần nghề nghiệp, nhật ký hệ thống, phân tích, báo lỗi, số liệu sử dụng, nội dung thông báo, tiêu đề email hay đường dẫn.</p>
+<p class="req-note"><strong>Đang mở:</strong> Bản rà soát thiết kế đang ghi nhận hai điểm chưa đạt: tài khoản đăng nhập của trẻ nằm cùng các tài khoản khác, và một bảng số liệu sử dụng hằng tháng đếm thành viên theo tài khoản. Cả hai đều được lên kế hoạch sửa trước khi ra mắt.</p>
+<dl class="req-meta">
+<dt>Bảo vệ</dt>
+<dd><span class="who"><a class="who-chip" href="https://manolaz.github.io/synapse-edu-site/vi/solutions/child/">Học viên nhỏ tuổi</a><a class="who-chip" href="https://manolaz.github.io/synapse-edu-site/vi/solutions/guardian/">Phụ huynh</a></span></dd>
+<dt>Được giữ trong</dt>
+<dd><a class="area-chip p-school" href="https://manolaz.github.io/synapse-edu-site/vi/data/school-records/">Hồ sơ nhà trường</a><a class="area-chip p-learning" href="https://manolaz.github.io/synapse-edu-site/vi/data/courses/">Khoá học và bài học</a><a class="area-chip p-learning" href="https://manolaz.github.io/synapse-edu-site/vi/data/learning-records/">Hồ sơ học tập</a><a class="area-chip p-learning" href="https://manolaz.github.io/synapse-edu-site/vi/data/competitions/">Cuộc thi</a><a class="area-chip p-platform" href="https://manolaz.github.io/synapse-edu-site/vi/data/usage/">Sử dụng và chi phí</a><a class="area-chip p-platform" href="https://manolaz.github.io/synapse-edu-site/vi/data/identity/">Tài khoản và tổ chức</a></dd>
+</dl>
+</li>
+<li class="req" id="r3">
+<div class="req-head"><span class="rule-id">R3</span><h2>Những gì đã công bố không bị sửa trực tiếp</h2><span class="how how-database">Cơ sở dữ liệu</span></div>
+<p>Bài học, điểm số hay học bạ đã công bố chỉ thay đổi qua phiên bản mới, một lần điều chỉnh có ghi lý do, hoặc học bạ thay thế. Sổ cái và ghi nhận chuyên cần chỉ được ghi thêm.</p>
+<dl class="req-meta">
+<dt>Bảo vệ</dt>
+<dd><span class="who"><span class="who-chip who-system">Mọi người</span></span></dd>
+<dt>Được giữ trong</dt>
+<dd><a class="area-chip p-school" href="https://manolaz.github.io/synapse-edu-site/vi/data/school-records/">Hồ sơ nhà trường</a><a class="area-chip p-learning" href="https://manolaz.github.io/synapse-edu-site/vi/data/courses/">Khoá học và bài học</a><a class="area-chip p-learning" href="https://manolaz.github.io/synapse-edu-site/vi/data/learning-records/">Hồ sơ học tập</a><a class="area-chip p-platform" href="https://manolaz.github.io/synapse-edu-site/vi/data/money/">Tiền</a></dd>
+</dl>
+</li>
+<li class="req" id="r4">
+<div class="req-head"><span class="rule-id">R4</span><h2>Quyền truy cập Google Drive hẹp nhất</h2><span class="how how-service">Dịch vụ</span></div>
+<p>Synapse chỉ xin quyền với những tệp người học chọn. Mã đăng nhập được mã hoá, và video của người học không bao giờ bị tải về hay sao chép vào kho lưu trữ của chúng tôi.</p>
+<dl class="req-meta">
+<dt>Bảo vệ</dt>
+<dd><span class="who"><a class="who-chip" href="https://manolaz.github.io/synapse-edu-site/vi/solutions/child/">Học viên nhỏ tuổi</a><a class="who-chip" href="https://manolaz.github.io/synapse-edu-site/vi/solutions/adult-learner/">Người học trưởng thành</a><a class="who-chip" href="https://manolaz.github.io/synapse-edu-site/vi/solutions/guardian/">Phụ huynh</a></span></dd>
+<dt>Được giữ trong</dt>
+<dd><a class="area-chip p-learning" href="https://manolaz.github.io/synapse-edu-site/vi/data/learning-records/">Hồ sơ học tập</a></dd>
+</dl>
+</li>
+<li class="req" id="r5">
+<div class="req-head"><span class="rule-id">R5</span><h2>Không có trò chuyện riêng giữa giáo viên và trẻ</h2><span class="how how-both">Cơ sở dữ liệu và dịch vụ</span></div>
+<p>Mọi cuộc trò chuyện có trẻ vị thành niên đều hiển thị với phụ huynh và người phụ trách bảo vệ trẻ em của tổ chức.</p>
+<dl class="req-meta">
+<dt>Bảo vệ</dt>
+<dd><span class="who"><a class="who-chip" href="https://manolaz.github.io/synapse-edu-site/vi/solutions/child/">Học viên nhỏ tuổi</a><a class="who-chip" href="https://manolaz.github.io/synapse-edu-site/vi/solutions/guardian/">Phụ huynh</a></span></dd>
+<dt>Được giữ trong</dt>
+<dd><a class="area-chip p-school" href="https://manolaz.github.io/synapse-edu-site/vi/data/school-records/">Hồ sơ nhà trường</a></dd>
+</dl>
+</li>
+<li class="req" id="r6">
+<div class="req-head"><span class="rule-id">R6</span><h2>Đồng ý trước khi ghi hình</h2><span class="how how-service">Dịch vụ</span></div>
+<p>Trẻ không thể nộp video hay âm thanh cho đến khi người đại diện hợp pháp đồng ý, và cả chính trẻ từ độ tuổi cần hỏi ý kiến theo quy định quốc gia (7 tuổi trong gói Việt Nam). Khi chưa biết tuổi, trẻ được coi là đủ tuổi để được hỏi.</p>
+<dl class="req-meta">
+<dt>Bảo vệ</dt>
+<dd><span class="who"><a class="who-chip" href="https://manolaz.github.io/synapse-edu-site/vi/solutions/child/">Học viên nhỏ tuổi</a><a class="who-chip" href="https://manolaz.github.io/synapse-edu-site/vi/solutions/guardian/">Phụ huynh</a></span></dd>
+<dt>Được giữ trong</dt>
+<dd><a class="area-chip p-school" href="https://manolaz.github.io/synapse-edu-site/vi/data/school-records/">Hồ sơ nhà trường</a><a class="area-chip p-learning" href="https://manolaz.github.io/synapse-edu-site/vi/data/learning-records/">Hồ sơ học tập</a></dd>
+</dl>
+</li>
+<li class="req" id="r7">
+<div class="req-head"><span class="rule-id">R7</span><h2>Tiền chính xác, theo từng loại tiền</h2><span class="how how-database">Cơ sở dữ liệu</span></div>
+<p>Số tiền là số nguyên theo đơn vị nhỏ nhất của từng loại tiền. Mọi khoản đều ghi rõ loại tiền, không bao giờ cộng các loại tiền khác nhau, tỷ giá chỉ để hiển thị, và sổ cái chỉ được ghi thêm.</p>
+<dl class="req-meta">
+<dt>Bảo vệ</dt>
+<dd><span class="who"><span class="who-chip who-system">Mọi người</span></span></dd>
+<dt>Được giữ trong</dt>
+<dd><a class="area-chip p-platform" href="https://manolaz.github.io/synapse-edu-site/vi/data/money/">Tiền</a><a class="area-chip p-school" href="https://manolaz.github.io/synapse-edu-site/vi/data/school-records/">Hồ sơ nhà trường</a><a class="area-chip p-commerce" href="https://manolaz.github.io/synapse-edu-site/vi/data/affiliates/">Đối tác giới thiệu</a></dd>
+</dl>
+</li>
+<li class="req" id="r8">
+<div class="req-head"><span class="rule-id">R8</span><h2>Không để bí mật trong mã nguồn</h2><span class="how how-process">Quy trình</span></div>
+<p>Mật khẩu, khoá và mã truy cập không bao giờ được lưu trong kho mã nguồn.</p>
+<dl class="req-meta">
+<dt>Bảo vệ</dt>
+<dd><span class="who"><span class="who-chip who-system">Mọi người</span></span></dd>
+<dt>Được giữ trong</dt>
+<dd><a class="area-chip p-platform" href="https://manolaz.github.io/synapse-edu-site/vi/data/shared/">Dịch vụ dùng chung và phân tích</a></dd>
+</dl>
+</li>
+<li class="req" id="r9">
+<div class="req-head"><span class="rule-id">R9</span><h2>Thực phẩm truy xuất được</h2><span class="how how-both">Cơ sở dữ liệu và dịch vụ</span></div>
+<p>Mỗi dòng đơn hàng đồ ăn uống ghi lại lô hàng đã xuất, nên khi thu hồi một lần tìm là thấy mọi người mua. Không bao giờ xuất lô hàng có hạn dùng còn lại dưới mức tối thiểu.</p>
+<dl class="req-meta">
+<dt>Bảo vệ</dt>
+<dd><span class="who"><a class="who-chip" href="https://manolaz.github.io/synapse-edu-site/vi/solutions/guardian/">Phụ huynh</a><a class="who-chip" href="https://manolaz.github.io/synapse-edu-site/vi/solutions/child/">Học viên nhỏ tuổi</a><a class="who-chip" href="https://manolaz.github.io/synapse-edu-site/vi/solutions/adult-learner/">Người học trưởng thành</a><a class="who-chip" href="https://manolaz.github.io/synapse-edu-site/vi/solutions/merchant/">Người bán đối tác</a></span></dd>
+<dt>Được giữ trong</dt>
+<dd><a class="area-chip p-commerce" href="https://manolaz.github.io/synapse-edu-site/vi/data/store/">Cửa hàng</a></dd>
+</dl>
+</li>
+<li class="req" id="r10">
+<div class="req-head"><span class="rule-id">R10</span><h2>Không bán thực phẩm khi thiếu giấy tờ</h2><span class="how how-database">Cơ sở dữ liệu</span></div>
+<p>Sản phẩm đồ ăn uống không thể mở bán khi thiếu giấy tờ theo quy định của quốc gia và chưa qua duyệt. Giấy tờ hết hạn sẽ tự động tạm dừng sản phẩm.</p>
+<dl class="req-meta">
+<dt>Bảo vệ</dt>
+<dd><span class="who"><a class="who-chip" href="https://manolaz.github.io/synapse-edu-site/vi/solutions/guardian/">Phụ huynh</a><a class="who-chip" href="https://manolaz.github.io/synapse-edu-site/vi/solutions/child/">Học viên nhỏ tuổi</a><a class="who-chip" href="https://manolaz.github.io/synapse-edu-site/vi/solutions/adult-learner/">Người học trưởng thành</a></span></dd>
+<dt>Được giữ trong</dt>
+<dd><a class="area-chip p-commerce" href="https://manolaz.github.io/synapse-edu-site/vi/data/store/">Cửa hàng</a><a class="area-chip p-platform" href="https://manolaz.github.io/synapse-edu-site/vi/data/country/">Quy định quốc gia</a></dd>
+</dl>
+</li>
+<li class="req" id="r11">
+<div class="req-head"><span class="rule-id">R11</span><h2>Chỉ người lớn được thanh toán</h2><span class="how how-service">Dịch vụ</span></div>
+<p>Trẻ em được xem những gì trường cho phép nhưng không thể mua. Phụ huynh mua thay.</p>
+<dl class="req-meta">
+<dt>Bảo vệ</dt>
+<dd><span class="who"><a class="who-chip" href="https://manolaz.github.io/synapse-edu-site/vi/solutions/child/">Học viên nhỏ tuổi</a><a class="who-chip" href="https://manolaz.github.io/synapse-edu-site/vi/solutions/guardian/">Phụ huynh</a></span></dd>
+<dt>Được giữ trong</dt>
+<dd><a class="area-chip p-commerce" href="https://manolaz.github.io/synapse-edu-site/vi/data/store/">Cửa hàng</a></dd>
+</dl>
+</li>
+<li class="req" id="r12">
+<div class="req-head"><span class="rule-id">R12</span><h2>Giao hàng đến trường dùng mã, không dùng tên</h2><span class="how how-both">Cơ sở dữ liệu và dịch vụ</span></div>
+<p>Đơn hàng giao đến trường mang một mã không chứa thông tin. Cửa hàng không bao giờ ghi lại đơn hàng dành cho em nào hay lớp nào.</p>
+<dl class="req-meta">
+<dt>Bảo vệ</dt>
+<dd><span class="who"><a class="who-chip" href="https://manolaz.github.io/synapse-edu-site/vi/solutions/child/">Học viên nhỏ tuổi</a><a class="who-chip" href="https://manolaz.github.io/synapse-edu-site/vi/solutions/guardian/">Phụ huynh</a></span></dd>
+<dt>Được giữ trong</dt>
+<dd><a class="area-chip p-commerce" href="https://manolaz.github.io/synapse-edu-site/vi/data/store/">Cửa hàng</a><a class="area-chip p-school" href="https://manolaz.github.io/synapse-edu-site/vi/data/school-records/">Hồ sơ nhà trường</a></dd>
+</dl>
+</li>
+<li class="req" id="r14">
+<div class="req-head"><span class="rule-id">R14</span><h2>Mọi yêu cầu đều được đếm</h2><span class="how how-service">Dịch vụ</span></div>
+<p>Mọi yêu cầu đến cơ sở dữ liệu đều được đếm theo tổ chức, vai trò và tính năng, để chi phí của mỗi tổ chức được báo cáo công bằng.</p>
+<dl class="req-meta">
+<dt>Bảo vệ</dt>
+<dd><span class="who"><a class="who-chip" href="https://manolaz.github.io/synapse-edu-site/vi/solutions/org-admin/">Chủ trường và quản trị viên</a></span></dd>
+<dt>Được giữ trong</dt>
+<dd><a class="area-chip p-platform" href="https://manolaz.github.io/synapse-edu-site/vi/data/usage/">Sử dụng và chi phí</a></dd>
+</dl>
+</li>
+<li class="req" id="r15">
+<div class="req-head"><span class="rule-id">R15</span><h2>Số liệu theo vai trò, không theo từng trẻ</h2><span class="how how-service">Dịch vụ</span></div>
+<p>Báo cáo chi phí và sử dụng thể hiện giáo viên, học sinh và phụ huynh theo nhóm, không bao giờ theo từng người.</p>
+<p class="req-note"><strong>Đang mở:</strong> Đang mở trong bản rà soát thiết kế: số thành viên hoạt động hằng tháng hiện lưu một dòng cho mỗi tài khoản; cách đếm sẽ được sửa để không định danh ai.</p>
+<dl class="req-meta">
+<dt>Bảo vệ</dt>
+<dd><span class="who"><a class="who-chip" href="https://manolaz.github.io/synapse-edu-site/vi/solutions/child/">Học viên nhỏ tuổi</a><a class="who-chip" href="https://manolaz.github.io/synapse-edu-site/vi/solutions/guardian/">Phụ huynh</a><a class="who-chip" href="https://manolaz.github.io/synapse-edu-site/vi/solutions/teacher/">Giáo viên</a></span></dd>
+<dt>Được giữ trong</dt>
+<dd><a class="area-chip p-platform" href="https://manolaz.github.io/synapse-edu-site/vi/data/usage/">Sử dụng và chi phí</a></dd>
+</dl>
+</li>
+<li class="req" id="r13">
+<div class="req-head"><span class="rule-id">R13</span><h2>Mỗi trường đặt quy định mua sắm riêng</h2><span class="how how-service">Dịch vụ</span></div>
+<p>Trong môi trường của một trường, cửa hàng theo quy định của trường đó. Mặc định chỉ hiển thị nhạc cụ và phụ kiện, ẩn đồ ăn không lành mạnh và đồ uống nhiều đường, và không có hoa hồng cho đồ ăn uống.</p>
+<dl class="req-meta">
+<dt>Bảo vệ</dt>
+<dd><span class="who"><a class="who-chip" href="https://manolaz.github.io/synapse-edu-site/vi/solutions/child/">Học viên nhỏ tuổi</a><a class="who-chip" href="https://manolaz.github.io/synapse-edu-site/vi/solutions/guardian/">Phụ huynh</a><a class="who-chip" href="https://manolaz.github.io/synapse-edu-site/vi/solutions/org-admin/">Chủ trường và quản trị viên</a></span></dd>
+<dt>Được giữ trong</dt>
+<dd><a class="area-chip p-platform" href="https://manolaz.github.io/synapse-edu-site/vi/data/identity/">Tài khoản và tổ chức</a><a class="area-chip p-commerce" href="https://manolaz.github.io/synapse-edu-site/vi/data/store/">Cửa hàng</a><a class="area-chip p-commerce" href="https://manolaz.github.io/synapse-edu-site/vi/data/affiliates/">Đối tác giới thiệu</a></dd>
+</dl>
+</li>
+<li class="req" id="r16">
+<div class="req-head"><span class="rule-id">R16</span><h2>Khoá học được mua dưới dạng suất học</h2><span class="how how-both">Cơ sở dữ liệu và dịch vụ</span></div>
+<p>Cửa hàng ghi lại ai trả tiền, không bao giờ ghi ai học. Khoá học đã thanh toán trở thành suất học tại tổ chức bán; người học chỉ được gắn vào khi người mua nhận suất hoặc phụ huynh giao suất.</p>
+<dl class="req-meta">
+<dt>Bảo vệ</dt>
+<dd><span class="who"><a class="who-chip" href="https://manolaz.github.io/synapse-edu-site/vi/solutions/child/">Học viên nhỏ tuổi</a><a class="who-chip" href="https://manolaz.github.io/synapse-edu-site/vi/solutions/guardian/">Phụ huynh</a><a class="who-chip" href="https://manolaz.github.io/synapse-edu-site/vi/solutions/adult-learner/">Người học trưởng thành</a></span></dd>
+<dt>Được giữ trong</dt>
+<dd><a class="area-chip p-market" href="https://manolaz.github.io/synapse-edu-site/vi/data/marketplace/">Chợ khoá học</a><a class="area-chip p-commerce" href="https://manolaz.github.io/synapse-edu-site/vi/data/store/">Cửa hàng</a><a class="area-chip p-school" href="https://manolaz.github.io/synapse-edu-site/vi/data/school-records/">Hồ sơ nhà trường</a></dd>
+</dl>
+</li>
+<li class="req" id="r17">
+<div class="req-head"><span class="rule-id">R17</span><h2>Phần nghề nghiệp chỉ dành cho người lớn</h2><span class="how how-database">Cơ sở dữ liệu</span></div>
+<p>Hồ sơ nghề nghiệp không thể tồn tại cho đến khi người dùng xác nhận đủ tuổi và nhà trường trả lời rằng họ không phải học viên vị thành niên; câu trả lời chưa rõ được coi là vị thành niên. Chứng chỉ chỉ rời khỏi trường khi người học trưởng thành chọn chia sẻ.</p>
+<dl class="req-meta">
+<dt>Bảo vệ</dt>
+<dd><span class="who"><a class="who-chip" href="https://manolaz.github.io/synapse-edu-site/vi/solutions/child/">Học viên nhỏ tuổi</a><a class="who-chip" href="https://manolaz.github.io/synapse-edu-site/vi/solutions/adult-learner/">Người học trưởng thành</a></span></dd>
+<dt>Được giữ trong</dt>
+<dd><a class="area-chip p-careers" href="https://manolaz.github.io/synapse-edu-site/vi/data/careers/">Nghề nghiệp</a><a class="area-chip p-school" href="https://manolaz.github.io/synapse-edu-site/vi/data/school-records/">Hồ sơ nhà trường</a></dd>
+</dl>
+</li>
+<li class="req" id="r18">
+<div class="req-head"><span class="rule-id">R18</span><h2>Ứng viên quyết định nhà tuyển dụng thấy gì</h2><span class="how how-service">Dịch vụ</span></div>
+<p>Không thông tin nào về ứng viên đến tay nhà tuyển dụng, công ty tuyển dụng hay người giới thiệu cho đến khi ứng viên đồng ý. Thông tin liên lạc không bao giờ được hiển thị, và hồ sơ ứng tuyển là bản cố định của những gì đã gửi.</p>
+<dl class="req-meta">
+<dt>Bảo vệ</dt>
+<dd><span class="who"><a class="who-chip" href="https://manolaz.github.io/synapse-edu-site/vi/solutions/adult-learner/">Người học trưởng thành</a></span></dd>
+<dt>Được giữ trong</dt>
+<dd><a class="area-chip p-careers" href="https://manolaz.github.io/synapse-edu-site/vi/data/careers/">Nghề nghiệp</a></dd>
+</dl>
+</li>
+<li class="req" id="r19">
+<div class="req-head"><span class="rule-id">R19</span><h2>Một bên được ghi nhận cho mỗi lần tuyển</h2><span class="how how-database">Cơ sở dữ liệu</span></div>
+<p>Nguồn hợp lệ đầu tiên cho một nhà tuyển dụng và một ứng viên được ghi nhận trong thời hạn quy định. Không bao giờ phải trả cả tiền thưởng giới thiệu lẫn phí công ty tuyển dụng cho cùng một lần tuyển.</p>
+<dl class="req-meta">
+<dt>Bảo vệ</dt>
+<dd><span class="who"><a class="who-chip" href="https://manolaz.github.io/synapse-edu-site/vi/solutions/employer/">Nhà tuyển dụng</a><a class="who-chip" href="https://manolaz.github.io/synapse-edu-site/vi/solutions/agency/">Công ty tuyển dụng</a><a class="who-chip" href="https://manolaz.github.io/synapse-edu-site/vi/solutions/referrer/">Người giới thiệu việc làm</a></span></dd>
+<dt>Được giữ trong</dt>
+<dd><a class="area-chip p-careers" href="https://manolaz.github.io/synapse-edu-site/vi/data/careers/">Nghề nghiệp</a></dd>
+</dl>
+</li>
+<li class="req" id="r20">
+<div class="req-head"><span class="rule-id">R20</span><h2>Luật là dữ liệu</h2><span class="how how-database">Cơ sở dữ liệu</span></div>
+<p>Mọi thứ khác nhau theo quốc gia (tuổi, sự đồng ý, thuế, giấy tờ, xác minh danh tính, chương trình chính thức, tuần học) được lưu dưới dạng dữ liệu có phiên bản kèm nguồn pháp lý. Một quốc gia chưa được mở cho đến khi gói của quốc gia đó đầy đủ.</p>
+<dl class="req-meta">
+<dt>Bảo vệ</dt>
+<dd><span class="who"><span class="who-chip who-system">Mọi người</span></span></dd>
+<dt>Được giữ trong</dt>
+<dd><a class="area-chip p-platform" href="https://manolaz.github.io/synapse-edu-site/vi/data/country/">Quy định quốc gia</a></dd>
+</dl>
+</li>
+</ol>
+</div>
+</section>
+
+</main>
+<footer class="site-foot">
+<div class="wide">
+<div>
+<p>Synapse Edu đang được phát triển. Trạng thái tính năng được cập nhật trên trang lộ trình.</p>
+<p>Liên hệ: <a href="mailto:tristan@amoca.xyz">tristan@amoca.xyz</a></p>
+</div>
+<ul class="foot-links">
+<li><a href="https://manolaz.github.io/synapse-edu-site/vi/roadmap/">Lộ trình</a></li>
+<li><a href="https://manolaz.github.io/synapse-edu-site/vi/components/">Thành phần bản đồ</a></li>
+</ul>
+</div>
+</footer>
+<script src="https://manolaz.github.io/synapse-edu-site/js/site.js?h=64cf452db1c365668bb7" defer></script>
+</body>
+</html>
